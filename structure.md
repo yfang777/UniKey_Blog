@@ -1,6 +1,6 @@
 # UniKey Blog Structure
 
-The website keeps the agreed reading order below. Its visual design follows ENPIRE: a video opening with top-centered phase captions, cream background, serif typography, and an article outline with a mobile contents drawer. These notes remain open for discussion in chat.
+The website keeps the agreed reading order below. Its visual design follows ENPIRE: cream background, serif typography, and an article outline with a mobile contents drawer. These notes remain open for discussion in chat.
 
 ## Lessons from the references
 
@@ -15,6 +15,8 @@ The same keypoint programs support demonstration generation, policy failure dete
 Possible title: **UniKey: From Keypoint Programs to Robust Robot Policies**.
 
 ## Reading Order
+
+The author area is followed by the approved concatenated MP4 showing Hang Mug, Arrange Table, Flip and Arrange Shoe, and Pack Battery in one synchronized 2×2 frame with real-video keypoint overlays. Its panels adjoin without added task labels or gaps. It sits below the affiliations and Paper/Code buttons, before the introduction. The player is scaled to 90% of its previous enlarged size and retains the four-panel layout and one shared control bar.
 
 ### 1. Introducing UniKey
 

@@ -1,221 +1,712 @@
 {
   "task": "Hang Mug",
   "policy": "ACT",
+  "collected_at": "2026-11-02T05:19:50.921179+00:00",
   "round_numbering": {
     "first_round": 1,
     "initial_dataset_steps": 10000,
     "steps_per_round": 1000
   },
-  "sources": {
-    "unikey": {
-      "path": "/home/yuan/codegen/Codegen_Blender_Visualization/data/automatic_detection_correction/hang_mug_iterations_v1/success_rate_source_data.json",
-      "sha256": "fa29bc48b3c6ddc5fad6923b7733d0ec181d3608814a8109ff95768b1ed01b11"
-    },
-    "timeline": {
-      "path": "/home/yuan/codegen/Codegen_Blender_Visualization/data/automatic_detection_correction/hang_mug_iterations_v2/fast_camera_transition_with_success_rate_v3_timeline.json",
-      "sha256": "d778365e3647f8edc07bb513c884c03783e4e73c09a761d2c8b366cd72d0e88c"
-    }
-  },
   "timeline": [
     {
       "round": 1,
       "start": 0.0,
-      "end": 3.3333333333333335
+      "end": 3.3333333333333335,
+      "dataset_step": 10000,
+      "label": "Dataset Steps: 10k"
     },
     {
       "round": 6,
       "start": 3.3333333333333335,
-      "end": 6.133333333333334
+      "end": 6.133333333333334,
+      "dataset_step": 15000,
+      "label": "Dataset Steps: 15k"
     },
     {
       "round": 11,
       "start": 6.133333333333334,
-      "end": 8.266666666666667
+      "end": 8.266666666666667,
+      "dataset_step": 20000,
+      "label": "Dataset Steps: 20k"
     },
     {
       "round": 19,
       "start": 8.266666666666667,
-      "end": 10.666666666666666
+      "end": 10.666666666666666,
+      "dataset_step": 28000,
+      "label": "Dataset Steps: 28k"
     }
   ],
   "series": [
     {
       "id": "dense",
       "label": "Dense Sampling",
+      "experiment": "dense sampling",
       "color": "#6b4935",
       "stroke_width": 3.2,
       "points": [
         {
-          "round": 1,
-          "steps": 10000,
-          "successes": 28,
+          "round": -7.0,
+          "steps": 2000,
+          "successes": 8,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/dense_sample/rgb_abs_action/dataset_step_10000/ACT_rollout_seed_1/dataset_step_10000_test_rollout/info.json",
-          "sha256": "fa62863a00f68cd0c89fa79bd94d5b5a85431586a38c02eea2c09d57cf9093f1"
+          "success_rate": 0.08,
+          "source_row": 2,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -6.0,
+          "steps": 3000,
+          "successes": 10,
+          "trials": 100,
+          "success_rate": 0.1,
+          "source_row": 3,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -5.0,
+          "steps": 4000,
+          "successes": 10,
+          "trials": 100,
+          "success_rate": 0.1,
+          "source_row": 4,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -4.0,
+          "steps": 5000,
+          "successes": 11,
+          "trials": 100,
+          "success_rate": 0.11,
+          "source_row": 5,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -3.0,
+          "steps": 6000,
+          "successes": 16,
+          "trials": 100,
+          "success_rate": 0.16,
+          "source_row": 6,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -2.0,
+          "steps": 7000,
+          "successes": 16,
+          "trials": 100,
+          "success_rate": 0.16,
+          "source_row": 7,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -1.0,
+          "steps": 8000,
+          "successes": 17,
+          "trials": 100,
+          "success_rate": 0.17,
+          "source_row": 8,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 0.0,
+          "steps": 9000,
+          "successes": 15,
+          "trials": 100,
+          "success_rate": 0.15,
+          "source_row": 9,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 1.0,
+          "steps": 10000,
+          "successes": 18,
+          "trials": 100,
+          "success_rate": 0.18,
+          "source_row": 10,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 2.0,
+          "steps": 11000,
+          "successes": 21,
+          "trials": 100,
+          "success_rate": 0.21,
+          "source_row": 11,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 3.0,
+          "steps": 12000,
+          "successes": 31,
+          "trials": 100,
+          "success_rate": 0.31,
+          "source_row": 12,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 4.0,
+          "steps": 13000,
+          "successes": 31,
+          "trials": 100,
+          "success_rate": 0.31,
+          "source_row": 13,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 5.0,
+          "steps": 14000,
+          "successes": 36,
+          "trials": 100,
+          "success_rate": 0.36,
+          "source_row": 14,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 6.0,
+          "steps": 15000,
+          "successes": 34,
+          "trials": 100,
+          "success_rate": 0.34,
+          "source_row": 15,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 7.0,
+          "steps": 16000,
+          "successes": 44,
+          "trials": 100,
+          "success_rate": 0.44,
+          "source_row": 16,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 8.0,
+          "steps": 17000,
+          "successes": 46,
+          "trials": 100,
+          "success_rate": 0.46,
+          "source_row": 17,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 9.0,
+          "steps": 18000,
+          "successes": 43,
+          "trials": 100,
+          "success_rate": 0.43,
+          "source_row": 18,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 10.0,
+          "steps": 19000,
+          "successes": 50,
+          "trials": 100,
+          "success_rate": 0.5,
+          "source_row": 19,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 11.0,
+          "steps": 20000,
+          "successes": 58,
+          "trials": 100,
+          "success_rate": 0.58,
+          "source_row": 20,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 12.0,
+          "steps": 21000,
+          "successes": 55,
+          "trials": 100,
+          "success_rate": 0.55,
+          "source_row": 21,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 13.0,
+          "steps": 22000,
+          "successes": 56,
+          "trials": 100,
+          "success_rate": 0.56,
+          "source_row": 22,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 14.0,
+          "steps": 23000,
+          "successes": 64,
+          "trials": 100,
+          "success_rate": 0.64,
+          "source_row": 23,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 15.0,
+          "steps": 24000,
+          "successes": 71,
+          "trials": 100,
+          "success_rate": 0.71,
+          "source_row": 24,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 16.0,
+          "steps": 25000,
+          "successes": 70,
+          "trials": 100,
+          "success_rate": 0.7,
+          "source_row": 25,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 17.0,
+          "steps": 26000,
+          "successes": 73,
+          "trials": 100,
+          "success_rate": 0.73,
+          "source_row": 26,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 18.0,
+          "steps": 27000,
+          "successes": 76,
+          "trials": 100,
+          "success_rate": 0.76,
+          "source_row": 27,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 19.0,
+          "steps": 28000,
+          "successes": 81,
+          "trials": 100,
+          "success_rate": 0.81,
+          "source_row": 28,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 20.0,
+          "steps": 29000,
+          "successes": 78,
+          "trials": 100,
+          "success_rate": 0.78,
+          "source_row": 29,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 21.0,
+          "steps": 30000,
+          "successes": 79,
+          "trials": 100,
+          "success_rate": 0.79,
+          "source_row": 30,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 22.0,
+          "steps": 31000,
+          "successes": 83,
+          "trials": 100,
+          "success_rate": 0.83,
+          "source_row": 31,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 23.0,
+          "steps": 32000,
+          "successes": 83,
+          "trials": 100,
+          "success_rate": 0.83,
+          "source_row": 32,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 24.0,
+          "steps": 33000,
+          "successes": 86,
+          "trials": 100,
+          "success_rate": 0.86,
+          "source_row": 33,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 25.0,
+          "steps": 34000,
+          "successes": 85,
+          "trials": 100,
+          "success_rate": 0.85,
+          "source_row": 34,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 26.0,
+          "steps": 35000,
+          "successes": 88,
+          "trials": 100,
+          "success_rate": 0.88,
+          "source_row": 35,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 27.0,
+          "steps": 36000,
+          "successes": 92,
+          "trials": 100,
+          "success_rate": 0.92,
+          "source_row": 36,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 28.0,
+          "steps": 37000,
+          "successes": 94,
+          "trials": 100,
+          "success_rate": 0.94,
+          "source_row": 37,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 29.0,
+          "steps": 38000,
+          "successes": 91,
+          "trials": 100,
+          "success_rate": 0.91,
+          "source_row": 38,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 30.0,
+          "steps": 39000,
+          "successes": 92,
+          "trials": 100,
+          "success_rate": 0.92,
+          "source_row": 39,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 31.0,
+          "steps": 40000,
+          "successes": 94,
+          "trials": 100,
+          "success_rate": 0.94,
+          "source_row": 40,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         }
       ]
     },
     {
       "id": "unikey",
       "label": "UniKey",
+      "experiment": "0p02_time_3",
       "color": "#37895b",
       "stroke_width": 3.2,
       "points": [
         {
-          "round": 1,
+          "round": -6.0,
+          "steps": 3000,
+          "successes": 17,
+          "trials": 100,
+          "success_rate": 0.17,
+          "source_row": 41,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -5.0,
+          "steps": 4000,
+          "successes": 33,
+          "trials": 100,
+          "success_rate": 0.33,
+          "source_row": 42,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -4.0,
+          "steps": 5000,
+          "successes": 39,
+          "trials": 100,
+          "success_rate": 0.39,
+          "source_row": 43,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -3.0,
+          "steps": 6000,
+          "successes": 43,
+          "trials": 100,
+          "success_rate": 0.43,
+          "source_row": 44,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -2.0,
+          "steps": 7000,
+          "successes": 57,
+          "trials": 100,
+          "success_rate": 0.57,
+          "source_row": 45,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": -1.0,
+          "steps": 8000,
+          "successes": 67,
+          "trials": 100,
+          "success_rate": 0.67,
+          "source_row": 46,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 0.0,
+          "steps": 9000,
+          "successes": 80,
+          "trials": 100,
+          "success_rate": 0.8,
+          "source_row": 47,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 1.0,
           "steps": 10000,
-          "successes": 28,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/dense_sample/rgb_abs_action/dataset_step_10000/ACT_rollout_seed_1/dataset_step_10000_test_rollout/info.json",
-          "sha256": "fa62863a00f68cd0c89fa79bd94d5b5a85431586a38c02eea2c09d57cf9093f1"
-        },
-        {
-          "round": 2,
-          "steps": 11000,
-          "successes": 36,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_11000_test_rollout/info.json",
-          "sha256": "c83be792f7ceac69b1c850a37569127b16220f728c64295e678a03dc9f35a92f"
-        },
-        {
-          "round": 3,
-          "steps": 12000,
-          "successes": 35,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_12000_test_rollout/info.json",
-          "sha256": "1b51a46caf52a55ca1544d5d705e2e37b28c8b7ce72bc03271a646bbc0b76a00"
-        },
-        {
-          "round": 4,
-          "steps": 13000,
-          "successes": 66,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_13000_test_rollout/info.json",
-          "sha256": "8bb58bfac2942ad0551ba40520a2cfd6bc0587b33463be80ccecbf0fad183d73"
-        },
-        {
-          "round": 5,
-          "steps": 14000,
-          "successes": 48,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_14000_test_rollout/info.json",
-          "sha256": "367fbf39cae88072b10fec1c174ca73eba24173731bcdec0f0c6a700862a3f56"
-        },
-        {
-          "round": 6,
-          "steps": 15000,
-          "successes": 72,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_15000_test_rollout/info.json",
-          "sha256": "ed756efcffeaed62cf1f72d9600221e93a868d8762bcfbbdd6deb5c868f07fa3"
-        },
-        {
-          "round": 7,
-          "steps": 16000,
           "successes": 82,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_16000_test_rollout/info.json",
-          "sha256": "22dba2fa3231fe99636844b4d7d92e7b58da20cc995c4ba98f581faa4f9fd55f"
+          "success_rate": 0.82,
+          "source_row": 48,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         },
         {
-          "round": 8,
-          "steps": 17000,
-          "successes": 86,
+          "round": 2.0,
+          "steps": 11000,
+          "successes": 90,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_17000_test_rollout/info.json",
-          "sha256": "6c2c9785a123fc946a2835157506ed8622d8fbb7ea0be134a84c320f7d8519db"
+          "success_rate": 0.9,
+          "source_row": 49,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         },
         {
-          "round": 9,
-          "steps": 18000,
+          "round": 3.0,
+          "steps": 12000,
+          "successes": 87,
+          "trials": 100,
+          "success_rate": 0.87,
+          "source_row": 50,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 4.0,
+          "steps": 13000,
           "successes": 92,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_18000_test_rollout/info.json",
-          "sha256": "e35828ff974aa0284f975231fc0390e04c8fce098ebd741745948112bc98c240"
+          "success_rate": 0.92,
+          "source_row": 51,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         },
         {
-          "round": 10,
-          "steps": 19000,
-          "successes": 86,
+          "round": 5.0,
+          "steps": 14000,
+          "successes": 93,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_19000_test_rollout/info.json",
-          "sha256": "fe25f9ec6c052be6fc2a7b60ff091ce8054af593d22eb90db2a43da502e356d5"
+          "success_rate": 0.93,
+          "source_row": 52,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         },
         {
-          "round": 11,
-          "steps": 20000,
-          "successes": 94,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_20000_test_rollout/info.json",
-          "sha256": "c1a73f2afbe4156f818ce1749fcaf9f0cfb883df81d26ecc0a3988df089f2bf0"
-        },
-        {
-          "round": 12,
-          "steps": 21000,
-          "successes": 91,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_21000_test_rollout/info.json",
-          "sha256": "2eb178538afa439f10d38bf7aa2dec80d429298628598b72c400445c4263fd47"
-        },
-        {
-          "round": 13,
-          "steps": 22000,
-          "successes": 91,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_22000_test_rollout/info.json",
-          "sha256": "ee5247bcbc8e4308aa37d2ff6cde025beb38a5cab2a9a2ad762173fa49faa9c2"
-        },
-        {
-          "round": 14,
-          "steps": 23000,
+          "round": 6.0,
+          "steps": 15000,
           "successes": 97,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_23000_test_rollout/info.json",
-          "sha256": "a8df06f12ef4bd3e1383ef68cd7ce267cad1bc9d8eecc9bec0eebb2ffd22b40b"
+          "success_rate": 0.97,
+          "source_row": 53,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         },
         {
-          "round": 15,
-          "steps": 24000,
-          "successes": 99,
-          "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_24000_test_rollout/info.json",
-          "sha256": "e50b3e519702edfac7437a32b3b656d7a9a18747eb340e5ae332f3b00c77f8ab"
-        },
-        {
-          "round": 16,
-          "steps": 25000,
+          "round": 7.0,
+          "steps": 16000,
           "successes": 98,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_25000_test_rollout/info.json",
-          "sha256": "78b304df0b1f56851bacb302566bad1114744b57330406bc57129e13404412a7"
+          "success_rate": 0.98,
+          "source_row": 54,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         },
         {
-          "round": 17,
-          "steps": 26000,
+          "round": 8.0,
+          "steps": 17000,
+          "successes": 98,
+          "trials": 100,
+          "success_rate": 0.98,
+          "source_row": 55,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
+        },
+        {
+          "round": 9.0,
+          "steps": 18000,
           "successes": 99,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_26000_test_rollout/info.json",
-          "sha256": "b976beff44d9c855c7595b2397c13aacf08b5bbbf9077bfffd54f5fc628efd5a"
+          "success_rate": 0.99,
+          "source_row": 56,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         },
         {
-          "round": 18,
-          "steps": 27000,
+          "round": 10.0,
+          "steps": 19000,
           "successes": 99,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_27000_test_rollout/info.json",
-          "sha256": "19d61257c72f36c5a758997b66e5a31ba2158779afb3c0815849a429d39378c2"
+          "success_rate": 0.99,
+          "source_row": 57,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         },
         {
-          "round": 19,
-          "steps": 28000,
+          "round": 11.0,
+          "steps": 20000,
           "successes": 100,
           "trials": 100,
-          "source": "/local/robopil/yuan/tasks/hang_mug/v20/hang_mug_pos_0p02_time_3/rgb_abs_action/ACT_seed_1/rollouts/dataset_step_28000_test_rollout/info.json",
-          "sha256": "bb03223ee8dcd5e20cdbba6b0eeebfc750925a93b9d0706e39cbfd0cc094efd9"
+          "success_rate": 1.0,
+          "source_row": 58,
+          "source": "robo02:/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+          "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce",
+          "counts_origin": "CSV success_rate times sim sample size specified by source plotting script"
         }
       ]
     }
   ],
-  "uncertainty": "Central 95% exact empirical bootstrap distributions of binary rollout means; not training-seed variation.",
-  "comparison_status": "Matching Dense Sampling evaluations after round 1 are required to complete the comparison curve."
+  "sources": {
+    "success_rate_sim.csv": {
+      "host": "robo02",
+      "path": "/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/success_rate_sim.csv",
+      "local_path": "/home/yuan/codegen/Codegen_Blender_Visualization/data/correction_loop/sources/hang-mug/robo02/success_rate_sim.csv",
+      "sha256": "2d123c5996bd1e052d3068d933377be7ca7a0a391b902fc8e7f03e1379e8c4ce"
+    },
+    "query_success_rate_sim.py": {
+      "host": "robo02",
+      "path": "/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/query_success_rate_sim.py",
+      "local_path": "/home/yuan/codegen/Codegen_Blender_Visualization/data/correction_loop/sources/hang-mug/robo02/query_success_rate_sim.py",
+      "sha256": "f5b9675c10d6af1604a423f9607c547a59d491c727fd20b69eb63b7edf987559"
+    },
+    "plot_success_rate.py": {
+      "host": "robo02",
+      "path": "/local/robopil/yuan/scripts/main_figure_v2/ACT_hang_mug/plot_success_rate.py",
+      "local_path": "/home/yuan/codegen/Codegen_Blender_Visualization/data/correction_loop/sources/hang-mug/robo02/plot_success_rate.py",
+      "sha256": "00feb1984d022c921ac1f8f25197e9d3e432801b1193aacbc4108bc856f674d5"
+    }
+  },
+  "source_version": "v19: the saved query_success_rate_sim.py explicitly reads task_root / v19",
+  "source_note": "Requested robo02 plot CSV is authoritative. Its 0p02_time_3 series is displayed as UniKey; it is not relabeled as v20. Demo motion retains its original 10k/15k/20k/28k budgets.",
+  "sample_size_origin": "DEFAULT_SAMPLE_SIZE_BY_SOURCE['sim'] in source plotting script; counts reconstructed from CSV, not independently recounted episode outcomes",
+  "uncertainty": "Central 95% empirical bootstrap distributions of binary rollout means using the source plotting script's n=100 convention.",
+  "comparison_status": "All 39 Dense Sampling and 18 UniKey checkpoints from the requested CSV are retained."
 }

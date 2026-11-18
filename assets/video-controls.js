@@ -23,6 +23,7 @@
     const label = video.getAttribute("aria-label") || "Demonstration";
     const player = document.createElement("div");
     player.className = "video-player";
+    const fullscreenTarget = video.closest("[data-correction-loop]") || player;
     const toolbar = document.createElement("div");
     toolbar.className = "video-controls";
     toolbar.setAttribute("role", "group");
@@ -62,7 +63,7 @@
 
     function updateProgress() {
       const ready = Number.isFinite(video.duration) && video.duration > 0;
-      const total = ready ? video.duration : durationHint;
+      const total = ready ? video.duration : (Number(video.dataset.duration) || durationHint);
       seek.disabled = !ready;
       const fraction = ready ? video.currentTime / video.duration : 0;
       seek.value = String(Math.round(fraction * 1000));
@@ -74,7 +75,7 @@
 
     toggle.addEventListener("click", () => {
       video.dispatchEvent(new CustomEvent("unikey:playback-intent", { detail: video.paused ? "play" : "pause" }));
-      if (video.paused) video.play().catch(() => { video.controls = true; });
+      if (video.paused) video.play().catch(error => { if (error.name !== "AbortError") video.controls = true; });
       else video.pause();
     });
     if (speed) {
@@ -88,13 +89,13 @@
       updateProgress();
     });
     expand.addEventListener("click", () => {
-      if (document.fullscreenElement === player) document.exitFullscreen().catch(() => {});
-      else if (player.requestFullscreen) player.requestFullscreen().catch(() => { video.controls = true; });
+      if (document.fullscreenElement === fullscreenTarget) document.exitFullscreen().catch(() => {});
+      else if (fullscreenTarget.requestFullscreen) fullscreenTarget.requestFullscreen().catch(() => { video.controls = true; });
       else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
     });
-    if (!player.requestFullscreen && !video.webkitEnterFullscreen) expand.hidden = true;
-    player.addEventListener("fullscreenchange", () => {
-      const expanded = document.fullscreenElement === player;
+    if (!fullscreenTarget.requestFullscreen && !video.webkitEnterFullscreen) expand.hidden = true;
+    fullscreenTarget.addEventListener("fullscreenchange", () => {
+      const expanded = document.fullscreenElement === fullscreenTarget;
       expand.setAttribute("aria-label", `${expanded ? "Exit fullscreen for" : "Expand"} ${label} video`);
       expand.querySelector("path").setAttribute("d", expanded ? collapsePath : expandPath);
     });

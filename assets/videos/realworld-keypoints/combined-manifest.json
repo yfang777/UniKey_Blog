@@ -1,0 +1,509 @@
+{
+  "video": "combined.mp4",
+  "video_sha256": "74d1838c6f96f8b000f16c8fc1c5646c7020217437d800eda212b8eaeec5e362",
+  "poster": "combined.jpg",
+  "poster_sha256": "be73ba5f896d836a4337e53955f722dc8ae18e5b2f9a8b4f9d1eb3f427b00d9a",
+  "poster_frame": 0,
+  "width": 2592,
+  "height": 1600,
+  "frames": 1800,
+  "fps": 30,
+  "duration_seconds": 60.0,
+  "bytes": 69045572,
+  "layout": "2x2",
+  "panels": [
+    {
+      "task": "hang-mug",
+      "label": "Hang Mug",
+      "source": "hang_mug_w_text_v2_keypoints.mp4",
+      "source_sha256": "8617caee6fd3b36989827c62700f2336396c35ea2fc4228e79bb03fcd696a349",
+      "annotations_sha256": "699b42a28044c488ed395acfb7b13852971a401e3cdd936d2af6255c28f1005e",
+      "source_frames": 1798,
+      "final_frame_hold_frames": 2,
+      "final_frame_hold_seconds": 0.06666666666666667,
+      "footage_xywh": [
+        0,
+        64,
+        1280,
+        720
+      ]
+    },
+    {
+      "task": "arrange-table",
+      "label": "Arrange Table",
+      "source": "table_arrange_v4_keypoints.mp4",
+      "source_sha256": "4c3d5f7508a6f4fe189fbff5cbf51fbb411ef2f77a49bbacdb9d2fcd6fd14b8c",
+      "annotations_sha256": "48ed95c454e76e9bc22eb90a48be923783127045817c6b9f836ab181fb5e43e5",
+      "source_frames": 1788,
+      "final_frame_hold_frames": 12,
+      "final_frame_hold_seconds": 0.4,
+      "footage_xywh": [
+        1312,
+        64,
+        1280,
+        720
+      ]
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "label": "Flip and Arrange Shoe",
+      "source": "flip_then_arrange_shoe_v4_keypoints.mp4",
+      "source_sha256": "e4c9e2a5728196faf749a58d035be97fe6be73d26e22de78190d72a705e44c88",
+      "annotations_sha256": "665bc1631fa3a3423bc844eb4afc8710d18c83251294565048121da8364a509f",
+      "source_frames": 1796,
+      "final_frame_hold_frames": 4,
+      "final_frame_hold_seconds": 0.13333333333333333,
+      "footage_xywh": [
+        0,
+        880,
+        1280,
+        720
+      ]
+    },
+    {
+      "task": "pack-battery",
+      "label": "Pack Battery",
+      "source": "pack_battery_v4_keypoints.mp4",
+      "source_sha256": "a3371551e456cc4342b44a7554b123e8701df8f0dc976e4fa1809e50ed79613f",
+      "annotations_sha256": "e2e2ba8b9c22a741a1684d9f0895d6c9c86f7e49cf2bce12a5398ff0fe87fae6",
+      "source_frames": 1800,
+      "final_frame_hold_frames": 0,
+      "final_frame_hold_seconds": 0.0,
+      "footage_xywh": [
+        1312,
+        880,
+        1280,
+        720
+      ]
+    }
+  ],
+  "label_height": 64,
+  "gap": 32,
+  "font_sha256": "286e05e5e444f44e50724df445808458dea58507e9805bba012b3b12d08ca122",
+  "full_source_frames": true,
+  "source_captions_preserved": true,
+  "review_badges": false,
+  "audio": "none",
+  "decoded_frames": 1800,
+  "sample_pixel_checks": [
+    {
+      "task": "hang-mug",
+      "frame": 0,
+      "source_frame": 0,
+      "mean_pixel_error": 1.4990592002868652,
+      "caption_region_error": 1.3051923513412476,
+      "max_keypoint_region_error": 6.639639854431152
+    },
+    {
+      "task": "hang-mug",
+      "frame": 1,
+      "source_frame": 1,
+      "mean_pixel_error": 1.539534091949463,
+      "caption_region_error": 1.4293322563171387,
+      "max_keypoint_region_error": 6.72924280166626
+    },
+    {
+      "task": "hang-mug",
+      "frame": 15,
+      "source_frame": 15,
+      "mean_pixel_error": 1.7912684679031372,
+      "caption_region_error": 2.4423558712005615,
+      "max_keypoint_region_error": 7.330167770385742
+    },
+    {
+      "task": "hang-mug",
+      "frame": 345,
+      "source_frame": 345,
+      "mean_pixel_error": 1.7972837686538696,
+      "caption_region_error": 2.5055394172668457,
+      "max_keypoint_region_error": 8.090333938598633
+    },
+    {
+      "task": "hang-mug",
+      "frame": 346,
+      "source_frame": 346,
+      "mean_pixel_error": 1.825512170791626,
+      "caption_region_error": 2.480849266052246,
+      "max_keypoint_region_error": 7.621377944946289
+    },
+    {
+      "task": "hang-mug",
+      "frame": 900,
+      "source_frame": 900,
+      "mean_pixel_error": 1.813105821609497,
+      "caption_region_error": 2.4966719150543213,
+      "max_keypoint_region_error": 7.4952521324157715
+    },
+    {
+      "task": "hang-mug",
+      "frame": 1770,
+      "source_frame": 1770,
+      "mean_pixel_error": 1.7248353958129883,
+      "caption_region_error": 2.4705982208251953,
+      "max_keypoint_region_error": 6.933284759521484
+    },
+    {
+      "task": "hang-mug",
+      "frame": 1787,
+      "source_frame": 1787,
+      "mean_pixel_error": 1.790963888168335,
+      "caption_region_error": 2.5822062492370605,
+      "max_keypoint_region_error": 6.409788131713867
+    },
+    {
+      "task": "hang-mug",
+      "frame": 1788,
+      "source_frame": 1788,
+      "mean_pixel_error": 1.7903324365615845,
+      "caption_region_error": 2.709038496017456,
+      "max_keypoint_region_error": 6.4090576171875
+    },
+    {
+      "task": "hang-mug",
+      "frame": 1795,
+      "source_frame": 1795,
+      "mean_pixel_error": 1.8400318622589111,
+      "caption_region_error": 2.5855982303619385,
+      "max_keypoint_region_error": 7.97540807723999
+    },
+    {
+      "task": "hang-mug",
+      "frame": 1797,
+      "source_frame": 1797,
+      "mean_pixel_error": 1.7649729251861572,
+      "caption_region_error": 2.582019329071045,
+      "max_keypoint_region_error": 7.665205955505371
+    },
+    {
+      "task": "hang-mug",
+      "frame": 1798,
+      "source_frame": 1797,
+      "mean_pixel_error": 1.7581604719161987,
+      "caption_region_error": 2.5825588703155518,
+      "max_keypoint_region_error": 7.862916946411133
+    },
+    {
+      "task": "hang-mug",
+      "frame": 1799,
+      "source_frame": 1797,
+      "mean_pixel_error": 1.7550369501113892,
+      "caption_region_error": 2.582158088684082,
+      "max_keypoint_region_error": 7.862916946411133
+    },
+    {
+      "task": "arrange-table",
+      "frame": 0,
+      "source_frame": 0,
+      "mean_pixel_error": 1.4930458068847656,
+      "caption_region_error": 1.3949358463287354,
+      "max_keypoint_region_error": 6.999269485473633
+    },
+    {
+      "task": "arrange-table",
+      "frame": 1,
+      "source_frame": 1,
+      "mean_pixel_error": 1.5414742231369019,
+      "caption_region_error": 1.423183798789978,
+      "max_keypoint_region_error": 7.9724860191345215
+    },
+    {
+      "task": "arrange-table",
+      "frame": 15,
+      "source_frame": 15,
+      "mean_pixel_error": 1.7589941024780273,
+      "caption_region_error": 1.485480785369873,
+      "max_keypoint_region_error": 7.585585594177246
+    },
+    {
+      "task": "arrange-table",
+      "frame": 345,
+      "source_frame": 345,
+      "mean_pixel_error": 1.8107494115829468,
+      "caption_region_error": 2.937580108642578,
+      "max_keypoint_region_error": 7.340150833129883
+    },
+    {
+      "task": "arrange-table",
+      "frame": 346,
+      "source_frame": 346,
+      "mean_pixel_error": 1.8036245107650757,
+      "caption_region_error": 2.919203996658325,
+      "max_keypoint_region_error": 7.36863899230957
+    },
+    {
+      "task": "arrange-table",
+      "frame": 900,
+      "source_frame": 900,
+      "mean_pixel_error": 1.8702003955841064,
+      "caption_region_error": 2.9616079330444336,
+      "max_keypoint_region_error": 8.194788932800293
+    },
+    {
+      "task": "arrange-table",
+      "frame": 1770,
+      "source_frame": 1770,
+      "mean_pixel_error": 1.7664391994476318,
+      "caption_region_error": 2.894054412841797,
+      "max_keypoint_region_error": 7.710494041442871
+    },
+    {
+      "task": "arrange-table",
+      "frame": 1787,
+      "source_frame": 1787,
+      "mean_pixel_error": 1.645580530166626,
+      "caption_region_error": 2.929433822631836,
+      "max_keypoint_region_error": 5.990016937255859
+    },
+    {
+      "task": "arrange-table",
+      "frame": 1788,
+      "source_frame": 1787,
+      "mean_pixel_error": 1.6265813112258911,
+      "caption_region_error": 2.920016050338745,
+      "max_keypoint_region_error": 5.990016937255859
+    },
+    {
+      "task": "arrange-table",
+      "frame": 1795,
+      "source_frame": 1787,
+      "mean_pixel_error": 1.602956771850586,
+      "caption_region_error": 2.9144070148468018,
+      "max_keypoint_region_error": 5.990016937255859
+    },
+    {
+      "task": "arrange-table",
+      "frame": 1797,
+      "source_frame": 1787,
+      "mean_pixel_error": 1.602948546409607,
+      "caption_region_error": 2.9144070148468018,
+      "max_keypoint_region_error": 5.990016937255859
+    },
+    {
+      "task": "arrange-table",
+      "frame": 1798,
+      "source_frame": 1787,
+      "mean_pixel_error": 1.602972388267517,
+      "caption_region_error": 2.914802312850952,
+      "max_keypoint_region_error": 5.990016937255859
+    },
+    {
+      "task": "arrange-table",
+      "frame": 1799,
+      "source_frame": 1787,
+      "mean_pixel_error": 1.6029669046401978,
+      "caption_region_error": 2.9144070148468018,
+      "max_keypoint_region_error": 5.990016937255859
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 0,
+      "source_frame": 0,
+      "mean_pixel_error": 1.6851435899734497,
+      "caption_region_error": 1.6719551086425781,
+      "max_keypoint_region_error": 6.0406622886657715
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 1,
+      "source_frame": 1,
+      "mean_pixel_error": 1.6750820875167847,
+      "caption_region_error": 1.7023985385894775,
+      "max_keypoint_region_error": 6.073289394378662
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 15,
+      "source_frame": 15,
+      "mean_pixel_error": 1.9347022771835327,
+      "caption_region_error": 1.9160256385803223,
+      "max_keypoint_region_error": 6.318480491638184
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 345,
+      "source_frame": 345,
+      "mean_pixel_error": 1.9694523811340332,
+      "caption_region_error": 3.071164608001709,
+      "max_keypoint_region_error": 6.746773719787598
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 346,
+      "source_frame": 346,
+      "mean_pixel_error": 1.9421340227127075,
+      "caption_region_error": 3.0592575073242188,
+      "max_keypoint_region_error": 6.7014851570129395
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 900,
+      "source_frame": 900,
+      "mean_pixel_error": 1.8475141525268555,
+      "caption_region_error": 3.305229663848877,
+      "max_keypoint_region_error": 7.550523281097412
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 1770,
+      "source_frame": 1770,
+      "mean_pixel_error": 1.927175521850586,
+      "caption_region_error": 3.010560989379883,
+      "max_keypoint_region_error": 7.968103408813477
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 1787,
+      "source_frame": 1787,
+      "mean_pixel_error": 1.9168376922607422,
+      "caption_region_error": 3.1005289554595947,
+      "max_keypoint_region_error": 6.407840251922607
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 1788,
+      "source_frame": 1788,
+      "mean_pixel_error": 1.9379868507385254,
+      "caption_region_error": 3.0832958221435547,
+      "max_keypoint_region_error": 6.600681781768799
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 1795,
+      "source_frame": 1795,
+      "mean_pixel_error": 1.8617339134216309,
+      "caption_region_error": 3.177590847015381,
+      "max_keypoint_region_error": 6.9819817543029785
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 1797,
+      "source_frame": 1795,
+      "mean_pixel_error": 1.8577104806900024,
+      "caption_region_error": 3.1679060459136963,
+      "max_keypoint_region_error": 6.981494903564453
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 1798,
+      "source_frame": 1795,
+      "mean_pixel_error": 1.8670934438705444,
+      "caption_region_error": 3.1698076725006104,
+      "max_keypoint_region_error": 7.005843639373779
+    },
+    {
+      "task": "flip-and-arrange-shoe",
+      "frame": 1799,
+      "source_frame": 1795,
+      "mean_pixel_error": 1.8619472980499268,
+      "caption_region_error": 3.167820453643799,
+      "max_keypoint_region_error": 7.005843639373779
+    },
+    {
+      "task": "pack-battery",
+      "frame": 0,
+      "source_frame": 0,
+      "mean_pixel_error": 1.7878247499465942,
+      "caption_region_error": 1.5104914903640747,
+      "max_keypoint_region_error": 7.526418209075928
+    },
+    {
+      "task": "pack-battery",
+      "frame": 1,
+      "source_frame": 1,
+      "mean_pixel_error": 1.6572937965393066,
+      "caption_region_error": 1.5523611307144165,
+      "max_keypoint_region_error": 7.743852138519287
+    },
+    {
+      "task": "pack-battery",
+      "frame": 15,
+      "source_frame": 15,
+      "mean_pixel_error": 2.050672769546509,
+      "caption_region_error": 2.9430716037750244,
+      "max_keypoint_region_error": 6.828341960906982
+    },
+    {
+      "task": "pack-battery",
+      "frame": 345,
+      "source_frame": 345,
+      "mean_pixel_error": 1.886719822883606,
+      "caption_region_error": 2.970069408416748,
+      "max_keypoint_region_error": 8.459216117858887
+    },
+    {
+      "task": "pack-battery",
+      "frame": 346,
+      "source_frame": 346,
+      "mean_pixel_error": 1.824556589126587,
+      "caption_region_error": 2.968979597091675,
+      "max_keypoint_region_error": 7.816897869110107
+    },
+    {
+      "task": "pack-battery",
+      "frame": 900,
+      "source_frame": 900,
+      "mean_pixel_error": 1.9151674509048462,
+      "caption_region_error": 3.1140811443328857,
+      "max_keypoint_region_error": 7.809593200683594
+    },
+    {
+      "task": "pack-battery",
+      "frame": 1770,
+      "source_frame": 1770,
+      "mean_pixel_error": 2.0162854194641113,
+      "caption_region_error": 2.8809828758239746,
+      "max_keypoint_region_error": 7.8780131340026855
+    },
+    {
+      "task": "pack-battery",
+      "frame": 1787,
+      "source_frame": 1787,
+      "mean_pixel_error": 2.01921010017395,
+      "caption_region_error": 3.1201655864715576,
+      "max_keypoint_region_error": 8.35086441040039
+    },
+    {
+      "task": "pack-battery",
+      "frame": 1788,
+      "source_frame": 1788,
+      "mean_pixel_error": 2.0016536712646484,
+      "caption_region_error": 3.0216238498687744,
+      "max_keypoint_region_error": 8.308011054992676
+    },
+    {
+      "task": "pack-battery",
+      "frame": 1795,
+      "source_frame": 1795,
+      "mean_pixel_error": 2.042006731033325,
+      "caption_region_error": 3.0423238277435303,
+      "max_keypoint_region_error": 6.629656791687012
+    },
+    {
+      "task": "pack-battery",
+      "frame": 1797,
+      "source_frame": 1797,
+      "mean_pixel_error": 2.0539629459381104,
+      "caption_region_error": 3.0396687984466553,
+      "max_keypoint_region_error": 6.519600868225098
+    },
+    {
+      "task": "pack-battery",
+      "frame": 1798,
+      "source_frame": 1798,
+      "mean_pixel_error": 2.0444867610931396,
+      "caption_region_error": 3.0512447357177734,
+      "max_keypoint_region_error": 6.467738151550293
+    },
+    {
+      "task": "pack-battery",
+      "frame": 1799,
+      "source_frame": 1799,
+      "mean_pixel_error": 2.147158622741699,
+      "caption_region_error": 3.0561537742614746,
+      "max_keypoint_region_error": 6.5860724449157715
+    }
+  ],
+  "timeline_alignment_verified": true,
+  "final_frame_holds_verified": true,
+  "source_captions_verified": true
+}

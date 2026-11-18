@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "task": "pack_battery",
+  "website_task": "pack-battery",
+  "video": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/existing_expert_grid_captions_20261028/pack-battery/combined.mp4",
+  "sha256": "d243b1de4980e9512fbf71667b066b5eebb4d193dac198d1364e8eb6e5cb96df",
+  "stream": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "duration": "14.633333",
+    "nb_frames": "439"
+  },
+  "caption": "Generate expert data for different object  initializations",
+  "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+  "font_family": [
+    "DejaVu Sans",
+    "Book"
+  ],
+  "font_size_px": 54,
+  "caption_style_source": "render/create_teaser_rewind_variants.py:175",
+  "caption_center_xy": [
+    960,
+    75
+  ],
+  "caption_panel_xyxy": [
+    180.0,
+    30,
+    1740.0,
+    120
+  ],
+  "intro_frames": 212,
+  "shrink_frames": 15,
+  "grid_frames": 212,
+  "grid_start_frame_zero_based": 227,
+  "grid_start_seconds": 7.566666666666666,
+  "intro_decoded_pixels_identical": true,
+  "original_shrink_frames_and_timing_retained": true,
+  "shrink_transition_mean_pixel_errors": [
+    1.262346161265432,
+    1.2804078253600824,
+    1.2110252700617283,
+    1.2520346257716048,
+    1.3192341820987654,
+    1.2976345486111112,
+    1.3308346193415639,
+    1.4804716435185186,
+    1.5312360146604937,
+    1.4960283243312757,
+    1.6454242219650206,
+    1.7849328060699587,
+    1.8882315779320988,
+    1.907445183899177,
+    1.9172554976851852
+  ],
+  "existing_episodes_and_timing_retained": true,
+  "poster_unchanged": true,
+  "all_joined_decoded_frames_match_segments": true,
+  "full_decode_passed": true,
+  "packet_timestamps_verified": true,
+  "caption_sample_checks": [
+    {
+      "grid_frame": 0,
+      "mean_pixel_error": 1.3256585969650205,
+      "caption_region_mean_error": 1.6927884615384616
+    },
+    {
+      "grid_frame": 106,
+      "mean_pixel_error": 1.48892377186214,
+      "caption_region_mean_error": 1.6608707264957265
+    },
+    {
+      "grid_frame": 211,
+      "mean_pixel_error": 1.4287381044238683,
+      "caption_region_mean_error": 1.6632554945054945
+    }
+  ],
+  "original_website_video": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/existing_expert_grid_captions_20261028/pack-battery/previous_website/combined.mp4",
+  "original_website_video_sha256": "79637c9d8835ea4f7c64475c4bf415b8ea9997377303e52dbd2fb6fec833dcdf",
+  "original_grid": "/home/yuan/codegen/Codegen_Blender_Visualization/data/live_text_generation/pack_battery_grid/pack_battery_v6_grid_4x3.mp4",
+  "original_grid_sha256": "5e72b43265f58200d7369d044837e42cf0af499cd0e3f7bf991e63ffe0c5067a",
+  "source_sha256": {
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf": "690243adfefe0ce154b547db6205794bd30ac4277275179517a90994f4980648",
+    "/home/yuan/codegen/Codegen_Blender_Visualization/render/create_teaser_rewind_variants.py": "01e921588f5ca714a0063ad6ab58bae61095bbc353f33f70844530c7e7719ed6"
+  },
+  "website_video": "assets/videos/pipeline/pack-battery/combined.mp4",
+  "website_sha256": "d243b1de4980e9512fbf71667b066b5eebb4d193dac198d1364e8eb6e5cb96df",
+  "website_poster_sha256": "533777e38580a60c66e0cb356ba8838964fefa33c5f6f8f47a731b3a3f2ea85f"
+}

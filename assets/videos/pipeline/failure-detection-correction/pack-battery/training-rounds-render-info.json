@@ -1,0 +1,40 @@
+{
+  "output": "assets/videos/pipeline/failure-detection-correction/pack-battery/training-rounds.mp4",
+  "output_sha256": "9d54989f45ee7d18f787758d6869365c75d4e1c03b02f1010ae16e942f2a41d4",
+  "resolution": [
+    1440,
+    1080
+  ],
+  "fps": 30,
+  "frame_count": 360,
+  "duration": 12.0,
+  "complete": true,
+  "encoded_video_verified": true,
+  "caption_native_fontsize": 36,
+  "caption_background": "transparent",
+  "caption_labels": [
+    "Dataset Steps: 6K",
+    "Dataset Steps: 20K"
+  ],
+  "correction_start_seconds": [
+    0.6734333237012228,
+    2.120099999936383
+  ],
+  "average_correction_start_seconds": [
+    0.6734333237012228,
+    2.120099999936383
+  ],
+  "average_caption_labels": [
+    "Average Failure Time: 0.67s",
+    "Average Failure Time: 2.12s"
+  ],
+  "illustrative_demo": true,
+  "comparison_policy": {
+    "first_unikey_100_percent_step": 20000,
+    "endpoint_is_illustrative": true
+  },
+  "artifact_directory": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/corrective_demos_illustrative_v7/work/pack-battery",
+  "source_metadata": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/corrective_demos_illustrative_v5/pack_battery/render_metadata.json",
+  "source_metadata_sha256": "4b1f0c0fb171caa4cfe40b7c3ef6cf42260d3e92e106c0eeefd3059f86a16f98",
+  "results_manifest": "data/correction-loop.json"
+}

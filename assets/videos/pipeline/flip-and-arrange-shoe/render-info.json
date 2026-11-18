@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "task": "flip_then_arrange_shoe",
+  "website_task": "flip-and-arrange-shoe",
+  "video": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/existing_expert_grid_captions_20261028/flip-and-arrange-shoe/combined.mp4",
+  "sha256": "c37620b9c8030f82adc1b39e68207b2a12ab49ae62c6b6bd025ae43b6d2da0a9",
+  "stream": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "duration": "29.800000",
+    "nb_frames": "894"
+  },
+  "caption": "Generate expert data for different object  initializations",
+  "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+  "font_family": [
+    "DejaVu Sans",
+    "Book"
+  ],
+  "font_size_px": 54,
+  "caption_style_source": "render/create_teaser_rewind_variants.py:175",
+  "caption_center_xy": [
+    960,
+    75
+  ],
+  "caption_panel_xyxy": [
+    180.0,
+    30,
+    1740.0,
+    120
+  ],
+  "intro_frames": 395,
+  "shrink_frames": 15,
+  "grid_frames": 484,
+  "grid_start_frame_zero_based": 410,
+  "grid_start_seconds": 13.666666666666666,
+  "intro_decoded_pixels_identical": true,
+  "original_shrink_frames_and_timing_retained": true,
+  "shrink_transition_mean_pixel_errors": [
+    1.2445714377572017,
+    1.2641121720679012,
+    1.2016042952674897,
+    1.242881622942387,
+    1.3142472029320988,
+    1.3091777584876543,
+    1.3435751028806584,
+    1.482909754372428,
+    1.6023456790123456,
+    1.5934728652263375,
+    1.5181610082304526,
+    1.7478129822530863,
+    1.841314782664609,
+    1.935829314557613,
+    1.8597643389917695
+  ],
+  "existing_episodes_and_timing_retained": true,
+  "poster_unchanged": true,
+  "all_joined_decoded_frames_match_segments": true,
+  "full_decode_passed": true,
+  "packet_timestamps_verified": true,
+  "caption_sample_checks": [
+    {
+      "grid_frame": 0,
+      "mean_pixel_error": 1.3075782857510287,
+      "caption_region_mean_error": 1.678546626984127
+    },
+    {
+      "grid_frame": 242,
+      "mean_pixel_error": 1.5442123199588478,
+      "caption_region_mean_error": 1.6741605616605617
+    },
+    {
+      "grid_frame": 483,
+      "mean_pixel_error": 1.3809778485082305,
+      "caption_region_mean_error": 1.6247157356532356
+    }
+  ],
+  "original_website_video": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/existing_expert_grid_captions_20261028/flip-and-arrange-shoe/previous_website/combined.mp4",
+  "original_website_video_sha256": "40d053f2a8caa2b511419972476f4efb699906bce543e59317ec8aa22538acfc",
+  "original_grid": "/home/yuan/codegen/Codegen_Blender_Visualization/data/live_text_generation/flip_then_arrange_shoe_grid/flip_then_arrange_shoe_v6_grid_4x3.mp4",
+  "original_grid_sha256": "1fc28c294a703353f0785c0eb16b45169c4b3689da02339f2bbab7751e3eb8d4",
+  "source_sha256": {
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf": "690243adfefe0ce154b547db6205794bd30ac4277275179517a90994f4980648",
+    "/home/yuan/codegen/Codegen_Blender_Visualization/render/create_teaser_rewind_variants.py": "01e921588f5ca714a0063ad6ab58bae61095bbc353f33f70844530c7e7719ed6"
+  },
+  "website_video": "assets/videos/pipeline/flip-and-arrange-shoe/combined.mp4",
+  "website_sha256": "c37620b9c8030f82adc1b39e68207b2a12ab49ae62c6b6bd025ae43b6d2da0a9",
+  "website_poster_sha256": "55c9d227e55c8912c79ab693d60de8bbd928e96bed21b7b973c487d552d04e16"
+}

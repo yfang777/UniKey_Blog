@@ -26,6 +26,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 VISUALIZATION = ROOT.parent / "Codegen_Blender_Visualization"
+sys.path.insert(0, str(VISUALIZATION))
+from render.wrist_camera import SELF_BODY, clipping_metadata, configure_wrist_scene
 ARCHIVE = ROOT.parent / "Codegen_Blender_Visualization_artifacts"
 OUTPUT = ROOT / "output/previews/domain-randomization"
 HANG_SOURCE = ARCHIVE / "20261008T164407Z/data/visualization/hang_mug/sample_12/planner_d/camera_perspective_1"
@@ -125,6 +127,7 @@ def prepare(task, directory):
         "principalpixel": (intrinsic[2:] / sensor * resolution).tolist(),
         "positions": positions, "quaternions": quaternions,
         "world_pos": positions[0], "world_xmat": np.asarray(matrices[0])[:3, :3].ravel().tolist(),
+        **clipping_metadata(),
     }
     payload["resolution"] = [RENDER_WIDTH, RENDER_HEIGHT]
     directory.mkdir(parents=True, exist_ok=True)
@@ -199,6 +202,7 @@ def render_mujoco(directory, manifest, payload, model, metadata, frames):
             matrix = np.asarray(metadata["camera_matrices"][frame - 1])
             data.cam_xpos[camera_id], data.cam_xmat[camera_id] = matrix[:3, 3], matrix[:3, :3].ravel()
             renderer.update(data, CAMERA, [RENDER_WIDTH, RENDER_HEIGHT])
+            configure_wrist_scene(model, renderer.scene)
             for geom in renderer.scene.geoms[:renderer.scene.ngeom]:
                 if geom.objtype != mujoco.mjtObj.mjOBJ_GEOM or geom.objid not in visible:
                     geom.rgba[3] = 0
@@ -260,6 +264,9 @@ def render_blender(directory):
     builder.configure_freestyle(args)
     cache = {}
     objects = [builder.make_visual_object(v, payload, builder.material_for_visual(v, cache)) for v in payload["visuals"]]
+    for obj, visual in zip(objects, payload["visuals"]):
+        if visual['body'] == SELF_BODY:
+            obj.visible_camera = False
     builder.keyframe_objects(payload, objects)
     builder.add_camera(payload)
     scene = bpy.context.scene
@@ -368,7 +375,16 @@ def main():
     parser.add_argument("--skip-render", action="store_true")
     parser.add_argument("--page-only", action="store_true", help="Refresh the preview page using already rendered assets")
     parser.add_argument("--blender-worker", type=Path)
+    parser.add_argument("--rebuild", action="store_true", help="Rebuild both views from the retained recordings when the old archives are unavailable")
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else None)
+    if args.rebuild:
+        from render.rebuild_domain_randomization import main as rebuild
+        sys.argv = [sys.argv[0], '--phase', 'render', '--output-dir', str(args.work_dir.resolve())]
+        for task in args.task or []:
+            sys.argv += ['--task', {'hang-mug': 'hang_mug', 'arrange-table': 'table_arrange',
+                                  'flip-and-arrange-shoe': 'flip_then_arrange_shoe', 'pack-battery': 'pack_battery'}[task]]
+        rebuild()
+        return
     if args.blender_worker:
         render_blender(args.blender_worker)
         return

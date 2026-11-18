@@ -1,0 +1,48 @@
+{
+  "output": "assets/videos/pipeline/failure-detection-correction/flip-and-arrange-shoe/training-rounds.mp4",
+  "output_sha256": "8f3855b85dc41865fd491fd21176d60e21234a46244c17f7c013e45cb523e888",
+  "resolution": [
+    1440,
+    1080
+  ],
+  "fps": 30,
+  "frame_count": 358,
+  "duration": 11.933333333333334,
+  "complete": true,
+  "encoded_video_verified": true,
+  "caption_native_fontsize": 36,
+  "caption_background": "transparent",
+  "caption_labels": [
+    "Dataset Steps: 3K",
+    "Dataset Steps: 15K",
+    "Dataset Steps: 28K",
+    "Dataset Steps: 39K"
+  ],
+  "correction_start_seconds": [
+    1.5240800209049898,
+    2.408080027104313,
+    4.460080025913472,
+    5.979999952319234
+  ],
+  "average_correction_start_seconds": [
+    1.5240800209049898,
+    2.408080027104313,
+    4.460080025913472,
+    5.979999952319234
+  ],
+  "average_caption_labels": [
+    "Average Failure Time: 1.52s",
+    "Average Failure Time: 2.41s",
+    "Average Failure Time: 4.46s",
+    "Average Failure Time: 5.98s"
+  ],
+  "illustrative_demo": true,
+  "comparison_policy": {
+    "first_unikey_100_percent_step": 39000,
+    "endpoint_is_illustrative": true
+  },
+  "artifact_directory": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/corrective_demos_shoe_5overlays_alternating_20261106/work/flip-and-arrange-shoe",
+  "source_metadata": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/corrective_demos_shoe_5overlays_alternating_20261106/flip_then_arrange_shoe/render_metadata.json",
+  "source_metadata_sha256": "9177abe4d7e3446bc9cf5fab0f3d9956709406cc68cd9431addd225c5e2fd68c",
+  "results_manifest": "data/correction-loop.json"
+}

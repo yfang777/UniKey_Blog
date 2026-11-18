@@ -1,0 +1,70 @@
+{
+  "source": "four_tasks_keypoints_concatenated.mp4",
+  "source_sha256": "e1922e0c7491c11693371832d9337acfcf54d8190c641a8de941a5f5dd3f5db1",
+  "source_validation_sha256": "a713c8ef2153170b88e7e3574f3c0082f82a876675111d08ae1f981bf2a64363",
+  "video": "concatenated.mp4",
+  "video_sha256": "6c5c65e4fe5db19d09e6b5382d0b2016c79aa02aec8dd97dcc9936329c51aacc",
+  "poster": "concatenated.jpg",
+  "poster_sha256": "027159304a57709dac1d933bab0db85a0d46db4c022bd4bb5744f139bf77174c",
+  "poster_frame": 0,
+  "width": 2560,
+  "height": 1440,
+  "decoded_frames": 1800,
+  "fps": "30/1",
+  "duration_seconds": 60.0,
+  "bytes": 67076482,
+  "layout": "2x2",
+  "full_frame": true,
+  "source_captions_preserved": true,
+  "added_text": false,
+  "gap": 0,
+  "audio": "none",
+  "sample_pixel_checks": [
+    {
+      "frame": 0,
+      "quadrant_mean_pixel_errors": [
+        1.365109920501709,
+        1.359848141670227,
+        1.5182812213897705,
+        1.6081514358520508
+      ]
+    },
+    {
+      "frame": 15,
+      "quadrant_mean_pixel_errors": [
+        1.6021795272827148,
+        1.5669928789138794,
+        1.7161386013031006,
+        1.8355884552001953
+      ]
+    },
+    {
+      "frame": 900,
+      "quadrant_mean_pixel_errors": [
+        1.6332266330718994,
+        1.6720178127288818,
+        1.688315987586975,
+        1.742433786392212
+      ]
+    },
+    {
+      "frame": 1787,
+      "quadrant_mean_pixel_errors": [
+        1.5919067859649658,
+        1.470289707183838,
+        1.7278168201446533,
+        1.7425123453140259
+      ]
+    },
+    {
+      "frame": 1799,
+      "quadrant_mean_pixel_errors": [
+        1.6631709337234497,
+        1.4565038681030273,
+        1.679045557975769,
+        1.9139620065689087
+      ]
+    }
+  ],
+  "approved_video_content_verified": true
+}

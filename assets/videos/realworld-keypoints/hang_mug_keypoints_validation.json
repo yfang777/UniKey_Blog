@@ -1,0 +1,68 @@
+{
+  "decoded_frames": 1798,
+  "native_size": [
+    2560,
+    1440
+  ],
+  "fps": 30.0,
+  "video_sha256": "dee76c7c840a1b84e567369c1668193f7d4e51ed45038a52a9a8ba7e83892f65",
+  "source": "/home/yuan/codegen/UniKey_Website/assets/videos/realworld-keypoints/hang_mug.mp4",
+  "source_sha256": "ab742481ebf15565ba9aa301013468dda3ed717be56552a99138be2d8cc9d1bb",
+  "annotations": "/home/yuan/codegen/UniKey_Website/output/hang_mug_font_update/review/review_frames.json",
+  "annotations_sha256": "13c908b31b91241e12f88319db0c01b7f78438a0e3f84f5b148c354f882ae50a",
+  "review_revision": "anatomical_v3",
+  "style_sha256": "4a6b26c3904997b8c6a0b21b1451462f5eda6cc8e4ccb7836a928dd4d29eaa78",
+  "full_frame": true,
+  "review_badges": false,
+  "numbered_frames": false,
+  "captions_removed": false,
+  "source_captions_preserved": true,
+  "source_audio_preserved": true,
+  "stage_specific": true,
+  "occluded_points_drawn": true,
+  "blender_style": true,
+  "output": "/home/yuan/codegen/UniKey_Website/assets/videos/realworld-keypoints/hang_mug_keypoints.mp4",
+  "source_audio_payload_identical": true,
+  "source_captions_verified": true,
+  "source_caption_font_size_preserved": true,
+  "keypoints_transferred_from": "/home/yuan/codegen/Codegen_Blender_Visualization/data/real_video_keypoints/hang_mug_stage_review_v3/review_frames.json",
+  "source_motion_validation": "/home/yuan/codegen/UniKey_Website/output/hang_mug_font_update/motion_alignment.json",
+  "sample_pixel_checks": [
+    {
+      "frame": 0,
+      "stage": "grasp",
+      "caption_mean_error": 2.1935851122058017,
+      "overlay_mean_error": 2.289748280679132
+    },
+    {
+      "frame": 15,
+      "stage": "hang",
+      "caption_mean_error": 2.2233869731800766,
+      "overlay_mean_error": 2.3467037395228885
+    },
+    {
+      "frame": 345,
+      "stage": "hang",
+      "caption_mean_error": 2.1607389162561574,
+      "overlay_mean_error": 2.3407135181603267
+    },
+    {
+      "frame": 935,
+      "stage": "grasp",
+      "caption_mean_error": 2.1215632183908046,
+      "overlay_mean_error": 2.3266427573608426
+    },
+    {
+      "frame": 1280,
+      "stage": "hang",
+      "caption_mean_error": 2.1253639846743293,
+      "overlay_mean_error": 2.3694468622394154
+    },
+    {
+      "frame": 1797,
+      "stage": "hang",
+      "caption_mean_error": 2.133087027914614,
+      "overlay_mean_error": 2.3776294863528906
+    }
+  ]
+}

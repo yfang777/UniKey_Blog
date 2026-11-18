@@ -6,6 +6,7 @@ __pycache__/
 *.py[cod]
 /_site/
 /output/correction-videos/
+/output/visualizations/
 
 # Temporary Blender scenes and intermediate grid renders.
 /tmp_hang_mug_grid_v1/

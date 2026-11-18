@@ -1,10 +1,12 @@
 {
   "arrange-table": {
-    "source": "data/automatic_detection_correction/table_arrange_v9",
-    "source_video_sha256": "047f441ed89d3b911062de60977b68c78753de2d3c1cec1e0b58e16464624aef",
-    "source_timeline_sha256": "7289852fbb8a091425e562e3c512f2c1b54872f09b14933844b79b1cfa781c9c",
-    "video_sha256": "ed5683f6e36537cd06cd9eec9f0d4f49a8f3e3e615cca9c0ee20996a23c8b0ee",
-    "poster_sha256": "de2cf74642558f7b5c99af5fa947683355ed18f25e451172df1d09eed1ce59d3",
+    "source": "data/automatic_detection_correction/table_arrange_v11",
+    "source_version": 11,
+    "source_validation_passed": true,
+    "source_video_sha256": "2b940e9237a849a9c33f5040f02c9d198d8e8baf859b1f4ef6ef1af4077e8a17",
+    "source_timeline_sha256": "96c22b249d03bf9e5a1f00e1e683f2ae4fa74be7d2409f9f1415b65070392176",
+    "video_sha256": "4f716618ae3dd3e2be0da4b055b7aefc680b39fdb22a12cb7013ff06f586a73d",
+    "poster_sha256": "59e70da0a82d3b3d8a9bd8f73bee13a5108975a268e3d2522fc84caf6ae05109",
     "resolution": [
       1904,
       1080
@@ -19,11 +21,28 @@
       1080
     ],
     "scene_stretched": false,
+    "encoding_crf": 12,
     "decoded_frames_compared": 414,
     "timestamps_verified": true,
-    "maximum_encoded_pixel_error": 1.2442982285506796,
-    "maximum_encoded_chart_error": 0.48485048010973936,
+    "maximum_encoded_pixel_error": 1.169701862226372,
+    "maximum_encoded_chart_error": 0.40393278463648835,
     "maximum_left_edge_white_fraction": 0.0,
+    "policy_frames_with_stage_keypoints_verified": 62,
+    "maximum_encoded_marker_error": 5.8946938775510205,
+    "no_policy_or_rewind_connections": true,
+    "policy_stage_transitions": [
+      {
+        "name": "grasp_spoon",
+        "source_render_frame": 0,
+        "source_native_frame": 0.0,
+        "keypoints": [
+          "left_gripper",
+          "right_gripper",
+          "spoon_grasp"
+        ]
+      }
+    ],
+    "source_video_copied_exactly": false,
     "threshold_trigger": {
       "threshold_cm": 2.0,
       "first_crossing_frame_zero_based": 41,
@@ -38,11 +57,13 @@
     "threshold_cm": 2.0
   },
   "flip-and-arrange-shoe": {
-    "source": "data/automatic_detection_correction/flip_then_arrange_shoe_v7",
-    "source_video_sha256": "25e8a7783cedb73b43b4ac93165834aed5cc5fe2dbc0b79a1260a70267446071",
-    "source_timeline_sha256": "c3ec9d2255d0a824f4813eaabcdfc000360ca73bba8b3deef62af2b76f51832d",
-    "video_sha256": "a965476ad67edb956595e247d78dd12d2c987106e31dce8b29642c337a0636f2",
-    "poster_sha256": "c5a37c5af354e4098db48d710473a8f2381308971cf205c98cbdd6c763c3c4c3",
+    "source": "data/automatic_detection_correction/flip_then_arrange_shoe_v11",
+    "source_version": 11,
+    "source_validation_passed": true,
+    "source_video_sha256": "3313ad6b6198434a6a72e361898784bd3adbb3b446f6a558e1f537a8d32d9f25",
+    "source_timeline_sha256": "7d1fecc296c148462d8d3d20f54233fd6f302907c1e18cf19f6dbb5b4f4661f2",
+    "video_sha256": "21632e9e5cf3cb51f588330c3c8c3d93f7d758f4ab7081ed7e8619bc8794a977",
+    "poster_sha256": "bb58156b8c3e10cc8974cdf084cf480aac4d3ae2c97be48476058568c63b0ab9",
     "resolution": [
       1904,
       1080
@@ -57,11 +78,28 @@
       1080
     ],
     "scene_stretched": false,
+    "encoding_crf": 12,
     "decoded_frames_compared": 535,
     "timestamps_verified": true,
-    "maximum_encoded_pixel_error": 1.2699262112252307,
-    "maximum_encoded_chart_error": 0.4576056241426612,
+    "maximum_encoded_pixel_error": 1.1650777440605873,
+    "maximum_encoded_chart_error": 0.3868086419753086,
     "maximum_left_edge_white_fraction": 0.0,
+    "policy_frames_with_stage_keypoints_verified": 101,
+    "maximum_encoded_marker_error": 5.690884353741497,
+    "no_policy_or_rewind_connections": true,
+    "policy_stage_transitions": [
+      {
+        "name": "flip_shoe",
+        "source_render_frame": 0,
+        "source_native_frame": 0.0,
+        "keypoints": [
+          "left_gripper",
+          "right_gripper",
+          "shoe_opening"
+        ]
+      }
+    ],
+    "source_video_copied_exactly": false,
     "threshold_trigger": null,
     "rewind_frames_matched_to_forward_values": 32,
     "rewind_distinct_bar_height_states": 29,
@@ -69,11 +107,13 @@
     "threshold_cm": 2.0
   },
   "pack-battery": {
-    "source": "data/automatic_detection_correction/pack_battery_v8",
-    "source_video_sha256": "d46427105aa13e14d1542c340057a85107035b61b0978c0f53fd72ec68cb56b4",
-    "source_timeline_sha256": "6c9d26a1d817e08e3205abc44d526943cc3af34b5464d3effc979ddff53d3e33",
-    "video_sha256": "0150d4a8ff459a24825413cd018da3b9cbcf2a756d36138e00b143eb0e2f5cd7",
-    "poster_sha256": "3ab12c84827df00a57f524304a1319c2e5b341315d5aec2fef41fc6619e6e8e7",
+    "source": "data/automatic_detection_correction/pack_battery_v11",
+    "source_version": 11,
+    "source_validation_passed": true,
+    "source_video_sha256": "c00321a7104a40168a5a2c8fc07fee0c4ee7c81c0748aa709b51f109a04355af",
+    "source_timeline_sha256": "b8b15d13c12daef177f2147de397890a2e4b88014c3a16eac141a835b30efdf5",
+    "video_sha256": "64c99fdcc26e0adbfb47c4b118d92cded3b118ef75d727235e335b308fe93e45",
+    "poster_sha256": "030f55cf0f118fee3b5c554c7954cd6e78c202343be5f0a5b9bd0f9c950d0e94",
     "resolution": [
       1904,
       1080
@@ -88,11 +128,37 @@
       1080
     ],
     "scene_stretched": false,
+    "encoding_crf": 12,
     "decoded_frames_compared": 306,
     "timestamps_verified": true,
-    "maximum_encoded_pixel_error": 1.299413191202407,
-    "maximum_encoded_chart_error": 0.5168799725651577,
+    "maximum_encoded_pixel_error": 1.220889420583048,
+    "maximum_encoded_chart_error": 0.4257174211248285,
     "maximum_left_edge_white_fraction": 0.0,
+    "policy_frames_with_stage_keypoints_verified": 139,
+    "maximum_encoded_marker_error": 6.868843537414966,
+    "no_policy_or_rewind_connections": true,
+    "policy_stage_transitions": [
+      {
+        "name": "grasp_battery",
+        "source_render_frame": 0,
+        "source_native_frame": 0.0,
+        "keypoints": [
+          "left_gripper",
+          "right_gripper",
+          "battery_grasp"
+        ]
+      },
+      {
+        "name": "place_battery",
+        "source_render_frame": 66,
+        "source_native_frame": 110.0,
+        "keypoints": [
+          "battery_bottom",
+          "container_slot"
+        ]
+      }
+    ],
+    "source_video_copied_exactly": false,
     "threshold_trigger": {
       "threshold_cm": 2.0,
       "first_crossing_frame_zero_based": 114,
@@ -103,6 +169,69 @@
     },
     "rewind_frames_matched_to_forward_values": 24,
     "rewind_distinct_bar_height_states": 24,
+    "fixed_axis_max_cm": 2.3529411764705883,
+    "threshold_cm": 2.0
+  },
+  "hang-mug": {
+    "source": "data/automatic_detection_correction/hang_mug_v11",
+    "source_version": 11,
+    "source_validation_passed": true,
+    "source_video_sha256": "4ba5ce848ffddbc288ff0007ca9fc8960999de16eab03eba56ffc31c6a3fcd08",
+    "source_timeline_sha256": "d252e41d2ad590e0a0c4ce9697345795dbbd571da3455fd756be515e35f12f44",
+    "video_sha256": "4ba5ce848ffddbc288ff0007ca9fc8960999de16eab03eba56ffc31c6a3fcd08",
+    "poster_sha256": "324701e41fdb168883842c9d788c010e1896a2f0ca63892e3529fbc20bb00c79",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "frames": 364,
+    "duration_seconds": 12.133333333333333,
+    "source_crop_xywh": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "scene_stretched": false,
+    "encoding_crf": 12,
+    "decoded_frames_compared": 364,
+    "timestamps_verified": true,
+    "maximum_encoded_pixel_error": 1.1975067515432098,
+    "maximum_encoded_chart_error": 0.46745816186556927,
+    "maximum_left_edge_white_fraction": 0.0,
+    "policy_frames_with_stage_keypoints_verified": 212,
+    "maximum_encoded_marker_error": 6.729795918367347,
+    "no_policy_or_rewind_connections": true,
+    "policy_stage_transitions": [
+      {
+        "name": "grasp_mug",
+        "source_render_frame": 0,
+        "source_native_frame": 0.0,
+        "keypoints": [
+          "left_gripper",
+          "right_gripper",
+          "mug_grasp"
+        ]
+      },
+      {
+        "name": "hang_mug",
+        "source_render_frame": 87,
+        "source_native_frame": 145.0,
+        "keypoints": [
+          "left_gripper",
+          "right_gripper",
+          "mug_handle_top",
+          "mug_handle_outer",
+          "mug_handle_bottom",
+          "rack_tip"
+        ]
+      }
+    ],
+    "source_video_copied_exactly": true,
+    "threshold_trigger": null,
+    "rewind_frames_matched_to_forward_values": 35,
+    "rewind_distinct_bar_height_states": 29,
     "fixed_axis_max_cm": 2.3529411764705883,
     "threshold_cm": 2.0
   }

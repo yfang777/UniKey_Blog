@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "task": "table_arrange",
+  "website_task": "arrange-table",
+  "video": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/existing_expert_grid_captions_20261028/arrange-table/combined.mp4",
+  "sha256": "e0a7bcf42b87a85cc287165f9aefeeec152f860855a013410ead9ab8624946cf",
+  "stream": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "duration": "41.533333",
+    "nb_frames": "1246"
+  },
+  "caption": "Generate expert data for different object  initializations",
+  "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+  "font_family": [
+    "DejaVu Sans",
+    "Book"
+  ],
+  "font_size_px": 54,
+  "caption_style_source": "render/create_teaser_rewind_variants.py:175",
+  "caption_center_xy": [
+    960,
+    75
+  ],
+  "caption_panel_xyxy": [
+    180.0,
+    30,
+    1740.0,
+    120
+  ],
+  "intro_frames": 675,
+  "shrink_frames": 15,
+  "grid_frames": 556,
+  "grid_start_frame_zero_based": 690,
+  "grid_start_seconds": 23.0,
+  "intro_decoded_pixels_identical": true,
+  "original_shrink_frames_and_timing_retained": true,
+  "shrink_transition_mean_pixel_errors": [
+    1.238913644547325,
+    1.2561479230967079,
+    1.1912014531893005,
+    1.2294685570987653,
+    1.2822071116255145,
+    1.241471193415638,
+    1.2359891010802468,
+    1.3979317772633746,
+    1.4851578575102882,
+    1.5156438078703705,
+    1.6006672775205761,
+    1.7278235918209877,
+    1.81702449845679,
+    1.8226409786522633,
+    1.8290478716563785
+  ],
+  "existing_episodes_and_timing_retained": true,
+  "poster_unchanged": true,
+  "all_joined_decoded_frames_match_segments": true,
+  "full_decode_passed": true,
+  "packet_timestamps_verified": true,
+  "caption_sample_checks": [
+    {
+      "grid_frame": 0,
+      "mean_pixel_error": 1.283040284207819,
+      "caption_region_mean_error": 1.6868589743589744
+    },
+    {
+      "grid_frame": 278,
+      "mean_pixel_error": 1.3904158629115226,
+      "caption_region_mean_error": 1.5563721001221
+    },
+    {
+      "grid_frame": 555,
+      "mean_pixel_error": 1.2866319444444445,
+      "caption_region_mean_error": 1.539524191086691
+    }
+  ],
+  "original_website_video": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/existing_expert_grid_captions_20261028/arrange-table/previous_website/combined.mp4",
+  "original_website_video_sha256": "31a9e0cde8e13c670a41987ba7694e04220c44ad53b72df2a3d99020b1622dcd",
+  "original_grid": "/home/yuan/codegen/Codegen_Blender_Visualization/data/live_text_generation/table_arrange_grid/table_arrange_v6_grid_4x3.mp4",
+  "original_grid_sha256": "1394a0c3eec53ada7309f56922594f0c02d48cc334b61cb5b70b36df7135dfbd",
+  "source_sha256": {
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf": "690243adfefe0ce154b547db6205794bd30ac4277275179517a90994f4980648",
+    "/home/yuan/codegen/Codegen_Blender_Visualization/render/create_teaser_rewind_variants.py": "01e921588f5ca714a0063ad6ab58bae61095bbc353f33f70844530c7e7719ed6"
+  },
+  "website_video": "assets/videos/pipeline/arrange-table/combined.mp4",
+  "website_sha256": "e0a7bcf42b87a85cc287165f9aefeeec152f860855a013410ead9ab8624946cf",
+  "website_poster_sha256": "bbb5daaa5b805c9cffef158bc40bc8a5e8eff51278bd859e0b172a84c753fa0d"
+}

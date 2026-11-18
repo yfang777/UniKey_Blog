@@ -1,0 +1,51 @@
+# Native 2560x1440 pixel coordinates. The shared Blender preset controls glyphs.
+blender_style: examples/render_episodes/hang_mug/overlay.yaml
+caption_rectangles: [[1690, 12, 2560, 215]]
+preview_frames: [0, 4, 8, 11, 15, 29, 45, 50, 75, 320, 935, 1280, 1500, 1797]
+proposal_stride: 10
+visibility_threshold: 0.7
+model_score_threshold: 0.55
+forward_backward_limit_px: 25
+anchor_agreement_limit_px: 45
+max_anchor_distance_frames: 45
+mask_distance_limit_px: 16
+upright_mug_grasp_fallback: true
+feature_pose_fallback:
+  enabled: true
+  minimum_inliers: 8
+  reference_agreement_limit_px: 35
+  require_surface_support: true
+  landmark_objects: {left_gripper: 0, right_gripper: 0, mug_grasp: 1, mug_handle_top: 1, mug_handle_outer: 1, mug_handle_bottom: 1}
+anchors:
+  - frame: 0
+    points: {mug_grasp: [580, 845], mug_handle_top: [464, 805], mug_handle_outer: [441, 866], mug_handle_bottom: [481, 929]}
+  - frame: 4
+    points: {mug_grasp: [580, 845], mug_handle_outer: [441, 866], mug_handle_bottom: [481, 929]}
+  - frame: 8
+    points: {mug_grasp: [614, 799], mug_handle_top: [481, 766], mug_handle_outer: [455, 834], mug_handle_bottom: [509, 908]}
+  - frame: 11
+    points: {mug_grasp: [816, 701], mug_handle_top: [779, 680], mug_handle_outer: [721, 765], mug_handle_bottom: [719, 820]}
+  - frame: 15
+    points: {mug_grasp: null, mug_handle_outer: [763, 861], mug_handle_bottom: [752, 918]}
+  - frame: 20
+    points: {mug_grasp: null, mug_handle_outer: [763, 861], mug_handle_bottom: [752, 918]}
+  - frame: 40
+    points: {mug_grasp: [477, 831], mug_handle_outer: [354, 876], mug_handle_bottom: [389, 924]}
+  - frame: 45
+    points: {mug_grasp: [465, 837], mug_handle_outer: [351, 882], mug_handle_bottom: [398, 948]}
+  - frame: 50
+    points: {mug_grasp: null, mug_handle_outer: [827, 875], mug_handle_bottom: [804, 937]}
+  - frame: 75
+    points: {mug_grasp: [822, 716], mug_handle_outer: [728, 758], mug_handle_bottom: [735, 826]}
+  - frame: 80
+    points: {mug_grasp: null, mug_handle_outer: [748, 854], mug_handle_bottom: [728, 916]}
+  - frame: 120
+    points: {mug_grasp: [391, 831], mug_handle_outer: [282, 875], mug_handle_bottom: [323, 934]}
+  - frame: 320
+    points: {mug_grasp: [508, 821], mug_handle_outer: [405, 867], mug_handle_bottom: [438, 928]}
+  - frame: 920
+    points: {mug_grasp: [686, 835], mug_handle_outer: [627, 895], mug_handle_bottom: [646, 958]}
+  - frame: 935
+    points: {mug_grasp: [460, 843], mug_handle_outer: [295, 878], mug_handle_bottom: [363, 952]}
+  - frame: 1280
+    points: {mug_grasp: null, mug_handle_outer: [757, 737], mug_handle_bottom: [774, 806]}

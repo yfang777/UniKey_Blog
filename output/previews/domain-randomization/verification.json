@@ -1,81 +1,53 @@
 {
-  "page_assets_resolve": true,
-  "http_page": 200,
-  "browser_ui_checked": false,
-  "browser_ui_note": "No connected browser is available.",
-  "videos": {
-    "hang-mug": {
-      "source_unchanged": true,
-      "byte_range_delivery": 206,
-      "outside_inset_ssim": 0.993762,
-      "frames": 256,
-      "duration_seconds": 5.12,
-      "fps": "50/1",
-      "preview_sha256": "6e4210e1b988643a41f72046ef55c26282b9fcc987466551ad4b0869b1e1a46b",
-      "inset": {
-        "width": 432,
-        "height": 243,
-        "margin": 12,
-        "border": 2,
-        "label": "wrist camera",
-        "label_position": "top-center",
-        "label_font_size": 20
-      }
+  "passed": true,
+  "reports": {
+    "hang_mug": {
+      "passed": true,
+      "output": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/Domain_Randomization_Smooth_Transitions/hang-mug.mp4",
+      "sha256": "7e7216934098a7f19ac745c5bdf13dec6af8d8bea008873112f8c18d15a89aab",
+      "frames": 307,
+      "fps": 50,
+      "resolution": [
+        960,
+        720
+      ],
+      "request_sha256": "f91f5320d422954052beaddba3a0c6bf8f43ed15dafcdcfd1c44eac6d2a11d42"
     },
-    "arrange-table": {
-      "source_unchanged": true,
-      "byte_range_delivery": 206,
-      "outside_inset_ssim": 0.993356,
+    "table_arrange": {
+      "passed": true,
+      "output": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/Domain_Randomization_Smooth_Transitions/arrange-table.mp4",
+      "sha256": "1296ba51461ee09d7bd5f3f7a60c5b08d74326f3770f05f3aa9edca31229b8b3",
       "frames": 250,
-      "duration_seconds": 5.0,
-      "fps": "50/1",
-      "preview_sha256": "3583a3b2074fa1d9c87fe0741ce0a9e53305189d9acd139c178b3d716d410066",
-      "inset": {
-        "width": 432,
-        "height": 243,
-        "margin": 12,
-        "border": 2,
-        "label": "wrist camera",
-        "label_position": "top-center",
-        "label_font_size": 20
-      }
+      "fps": 50,
+      "resolution": [
+        960,
+        720
+      ],
+      "request_sha256": "f58e55e81771fda8660227d0f174dcf53cc9af523c2c67e580c73aea4e7d25cc"
     },
-    "flip-and-arrange-shoe": {
-      "source_unchanged": true,
-      "byte_range_delivery": 206,
-      "outside_inset_ssim": 0.993403,
+    "flip_then_arrange_shoe": {
+      "passed": true,
+      "output": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/Domain_Randomization_Smooth_Transitions/flip-and-arrange-shoe.mp4",
+      "sha256": "7613e8962c9ea7ecc51ebfbdc55843699d552a792fcc0af545303ea585b71ea2",
       "frames": 250,
-      "duration_seconds": 5.0,
-      "fps": "50/1",
-      "preview_sha256": "ccd2e72f2c5e569502c5058ac9378fe8e5af6723824ab9c1c4d4e9b8d7c82e77",
-      "inset": {
-        "width": 432,
-        "height": 243,
-        "margin": 12,
-        "border": 2,
-        "label": "wrist camera",
-        "label_position": "top-center",
-        "label_font_size": 20
-      }
+      "fps": 50,
+      "resolution": [
+        960,
+        720
+      ],
+      "request_sha256": "a65a1ea1c71007ed3a032dbdc9bcd5e05bb88f66d28fd071ee5a2aced9f0596e"
     },
-    "pack-battery": {
-      "source_unchanged": true,
-      "byte_range_delivery": 206,
-      "outside_inset_ssim": 0.993074,
+    "pack_battery": {
+      "passed": true,
+      "output": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/Domain_Randomization_Smooth_Transitions/pack-battery.mp4",
+      "sha256": "8f7d8cc45819c3fdb1b6dfbaad28a92b277ddaa0092d7ec6a0085f03aa0d34d0",
       "frames": 250,
-      "duration_seconds": 5.0,
-      "fps": "50/1",
-      "preview_sha256": "e7e2b34657d1e6f703476ffd04ee105359daa82500d454a7d8a1e67becd91db8",
-      "inset": {
-        "width": 432,
-        "height": 243,
-        "margin": 12,
-        "border": 2,
-        "label": "wrist camera",
-        "label_position": "top-center",
-        "label_font_size": 20
-      }
+      "fps": 50,
+      "resolution": [
+        960,
+        720
+      ],
+      "request_sha256": "97d7611c1b0cfd3519c929617270da4e57f355850335c0cabfaba6f510de6cbe"
     }
-  },
-  "rendered_layout_checked": true
+  }
 }

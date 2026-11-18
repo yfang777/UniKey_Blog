@@ -127,7 +127,9 @@ def worker(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--visualization-root", type=Path, default=ROOT.parent / "Codegen_Blender_Visualization")
-    parser.add_argument("--work-dir", type=Path, default=ARCHIVE / "hang_mug_rounds_4x3_20261028")
+    parser.add_argument("--work-dir", type=Path, default=ROOT.parent / "Codegen_Blender_Visualization/data/correction_loop/legacy/hang-mug")
+    parser.add_argument("--annotations-only", action="store_true", help="Reuse the original 320 clean frames without running Blender")
+    parser.add_argument("--source-metadata", type=Path, default=ARCHIVE / "hang_mug_rounds_4x3_20261028/training-rounds/metadata.json")
     parser.add_argument("--samples", type=int, default=16)
     parser.add_argument("--preview", action="store_true")
     parser.add_argument("--worker", action="store_true")
@@ -140,14 +142,41 @@ def main():
         worker(args)
         return
     args.work_dir.mkdir(parents=True, exist_ok=True)
-    command = ["blender", "--background", "--threads", "4", "--python-exit-code", "1", "--python", str(Path(__file__).resolve()),
-               "--", "--worker", "--visualization-root", str(args.visualization_root), "--work-dir", str(args.work_dir),
-               "--samples", str(args.samples)]
-    if args.preview:
-        command.append("--preview")
-    with (args.work_dir / "render.log").open("w") as log:
-        subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, check=True)
     metadata = args.work_dir / "training-rounds/metadata.json"
+    if args.annotations_only:
+        source = args.source_metadata.resolve()
+        original = json.loads(source.read_text())
+        for frame in original["frames"]:
+            image = source.parent / "rendered" / f"frame_{frame['frame']:06d}.png"
+            if not image.is_file():
+                raise FileNotFoundError(image)
+        metadata.parent.mkdir(parents=True, exist_ok=True)
+        rendered = metadata.parent / "rendered"
+        if not rendered.exists():
+            rendered.symlink_to(source.parent / "rendered", target_is_directory=True)
+        original.update(output=str(args.work_dir / "training-rounds.mp4"), complete=not args.preview,
+                        clean_frame_source=str(source), clean_frame_source_sha256=digest(source))
+        if args.preview:
+            original["frames"] = [f for f in original["frames"] if f["frame"] in original["preview_frames"]]
+        metadata.write_text(json.dumps(original, indent=2) + "\n")
+    else:
+        command = ["blender", "--background", "--threads", "4", "--python-exit-code", "1", "--python", str(Path(__file__).resolve()),
+                   "--", "--worker", "--visualization-root", str(args.visualization_root), "--work-dir", str(args.work_dir),
+                   "--samples", str(args.samples)]
+        if args.preview:
+            command.append("--preview")
+        with (args.work_dir / "render.log").open("w") as log:
+            subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, check=True)
+    report = json.loads(metadata.read_text())
+    timeline = json.loads((ROOT / "data/hang-mug-improvement.json").read_text())["timeline"]
+    for frame in report["frames"]:
+        stage = timeline[frame["segment"]]
+        frame["dataset_step"] = stage["dataset_step"]
+        frame["label"] = stage["label"]
+    scale = report["resolution"][0] / report["source_resolution"][0]
+    report["caption_native_fontsize"] = round(report["label_style"]["fontsize"] * scale)
+    report["caption_labels"] = [stage["label"] for stage in timeline]
+    metadata.write_text(json.dumps(report, indent=2) + "\n")
     subprocess.run([sys.executable, str(args.visualization_root / "render_camera/render_camera_transition.py"),
                     "--finish", str(metadata)], check=True)
     if args.preview:
@@ -164,6 +193,8 @@ def main():
     report["output_sha256"] = digest(DESTINATION / "training-rounds.mp4")
     (DESTINATION / "training-rounds-render-info.json").write_text(json.dumps(report, indent=2) + "\n")
     html = (ROOT / "index.html").read_text()
+    html = html.replace("Hang Mug policy improvement across training rounds", "Hang Mug policy improvement by dataset step")
+    html = html.replace("Hang Mug: corrections across training rounds 1, 6, 11, and 19", "Hang Mug: corrections at dataset steps 10k, 15k, 20k, and 28k")
     for name in ("training-rounds.mp4", "training-rounds-poster.jpg"):
         relative = "./" + str((DESTINATION / name).relative_to(ROOT))
         html = re.sub(re.escape(relative) + r"(?:\?v=[^\"<>\s]+)?", relative + "?v=" + digest(DESTINATION / name)[:12], html)

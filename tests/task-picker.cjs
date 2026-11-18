@@ -117,7 +117,9 @@ function fixture(hash = '') {
     const markup = html.match(new RegExp('<figure class="automatic-corrections-video" id="iterations-' + task + '"([^>]*)>([\\s\\S]*?)</figure>'));
     assert(markup, 'each task must have a policy improvement panel');
     assert.strictEqual(/\bhidden\b/.test(markup[1]), index !== 0, 'Hang Mug is the default policy improvement video');
-    assert(markup[2].includes(index === 0 ? 'width="1440" height="1080"' : 'width="1920" height="1080"'));
+    assert(markup[2].includes('width="1440" height="1080"'));
+    assert(markup[1].includes('data-correction-loop'));
+    assert(markup[2].includes('class="round-improvement-plot"'));
     assert.strictEqual((markup[2].match(/<video\b/g) || []).length, 1);
     for (const attribute of ['src', 'poster']) {
       const mediaPath = markup[2].match(new RegExp(attribute + '="([^"?]+)'))[1];

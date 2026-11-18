@@ -1,0 +1,48 @@
+{
+  "output": "assets/videos/pipeline/failure-detection-correction/arrange-table/training-rounds.mp4",
+  "output_sha256": "20d4d4be51e8314bc55461105b0c8431a82c798c8a977f1acae3efdcb44483eb",
+  "resolution": [
+    1440,
+    1080
+  ],
+  "fps": 30,
+  "frame_count": 360,
+  "duration": 12.0,
+  "complete": true,
+  "encoded_video_verified": true,
+  "caption_native_fontsize": 36,
+  "caption_background": "transparent",
+  "caption_labels": [
+    "Dataset Steps: 6K",
+    "Dataset Steps: 10K",
+    "Dataset Steps: 14K",
+    "Dataset Steps: 18K"
+  ],
+  "correction_start_seconds": [
+    3.25215999322729,
+    7.1201199679723794,
+    8.745473307031801,
+    13.020153326427225
+  ],
+  "average_correction_start_seconds": [
+    3.25215999322729,
+    7.1201199679723794,
+    8.745473307031801,
+    13.020153326427225
+  ],
+  "average_caption_labels": [
+    "Average Failure Time: 3.25s",
+    "Average Failure Time: 7.12s",
+    "Average Failure Time: 8.75s",
+    "Average Failure Time: 13.02s"
+  ],
+  "illustrative_demo": true,
+  "comparison_policy": {
+    "first_unikey_100_percent_step": 18000,
+    "endpoint_is_illustrative": false
+  },
+  "artifact_directory": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/corrective_demos_illustrative_v7/work/arrange-table",
+  "source_metadata": "/home/yuan/codegen/Codegen_Blender_Visualization_artifacts/corrective_demos_illustrative_v7/table_arrange/render_metadata.json",
+  "source_metadata_sha256": "7086dacd99fdd06a2d09f2f0d5d971c581faabd974e4b3415cc99a7ce7e7d8fe",
+  "results_manifest": "data/correction-loop.json"
+}
