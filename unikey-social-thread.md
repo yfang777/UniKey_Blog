@@ -60,7 +60,7 @@ No real-world demonstrations or real-world policy fine-tuning.
 
 Columbia University + Toyota Research Institute
 
-https://yfang777.github.io/UniKey_Website/
+https://yfang777.github.io/UniKey_Blog/
 ```
 
 ## Video Attachments
@@ -95,6 +95,6 @@ These links point to the original local source files. Durations and resolutions 
 
 ## Editing Notes
 
-- Post 6 includes the public project URL: https://yfang777.github.io/UniKey_Website/.
+- Post 6 includes the public project URL: https://yfang777.github.io/UniKey_Blog/.
 - The V2+V3 combination, four-task rollout montage, and website end card are optional follow-on edits.
 - The copy uses “30 minutes” to match the evaluation reported on the website. The training claim refers to using no real-world demonstrations or real-world policy fine-tuning.

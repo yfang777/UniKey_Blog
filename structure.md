@@ -46,7 +46,7 @@ Explain how the keypoint program monitors execution, detects deviations, and sup
 
 Explain why corrective data helps, then present the comparison with dense sampling and the relevant sim-to-real results. Introduce each figure with the question it answers and state its main takeaway.
 
-#### Robotwin Benchmark
+#### RoboTwin2.0 Benchmark
 
 Compare UniKey and dense sampling across the 10 RoboTwin tasks, with task-selectable demonstrations and success-rate curves. Use the same heading format as Data Efficiency and Robustness.
 

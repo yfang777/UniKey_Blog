@@ -1,5 +1,7 @@
 # UniKey project website
 
+The affiliation logos are from the [Interactive World Simulator project page](https://www.yixuanwang.me/interactive_world_sim/).
+
 Static project page for **UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning**, with author names and affiliations for Columbia University and Toyota Research Institute.
 
 ## Preview
@@ -14,13 +16,13 @@ Open http://localhost:8000. The dependency-free preview server supports byte-ran
 
 ## Deployment
 
-Repository: [yfang777/UniKey_Website](https://github.com/yfang777/UniKey_Website).
+Repository: [yfang777/UniKey_Blog](https://github.com/yfang777/UniKey_Blog).
 
-The GitHub Pages deployment target is [https://yfang777.github.io/UniKey_Website/](https://yfang777.github.io/UniKey_Website/).
+The GitHub Pages deployment target is [https://yfang777.github.io/UniKey_Blog/](https://yfang777.github.io/UniKey_Blog/).
 
-The Paper button opens [UniKey.pdf](https://yfang777.github.io/UniKey_Website/UniKey.pdf), the updated manuscript supplied as `CodeGen_ICRA-2.pdf`.
+The Paper button opens [UniKey.pdf](https://yfang777.github.io/UniKey_Blog/UniKey.pdf), the current manuscript in the repository.
 
-The composed introduction video is included at [output/social/unikey-introduction.mp4](https://yfang777.github.io/UniKey_Website/output/social/unikey-introduction.mp4). Follow deployment progress in [GitHub Actions](https://github.com/yfang777/UniKey_Website/actions/workflows/deploy-pages.yml).
+The composed introduction video is included at [output/social/unikey-introduction.mp4](https://yfang777.github.io/UniKey_Blog/output/social/unikey-introduction.mp4). Follow deployment progress in [GitHub Actions](https://github.com/yfang777/UniKey_Blog/actions/workflows/deploy-pages.yml).
 
 Enable the repository's **Settings → Pages → Build and deployment → Source → GitHub Actions** once. The `Deploy website to GitHub Pages` workflow then validates and deploys every push to `main`; it can also be run manually from the Actions tab. Deployment status and the published URL appear in the `github-pages` environment.
 
@@ -93,9 +95,9 @@ All four domain-randomization videos include a synchronized 432 × 243 wrist-cam
 
 The main footage comes from `../Codegen_Blender_Visualization_artifacts/20261008T164407Z/data/visualization/hang_mug/sample_12/planner_d/camera_perspective_1/domain_randomization_camera_4x3/domain_randomization.mp4` for Hang Mug and `../Codegen_Blender_Visualization/data/domain_randomization/{table_arrange,flip_then_arrange_shoe,pack_battery}/domain_randomization_mujoco.mp4` for the other tasks. Rebuild with `python scripts/preview_domain_randomization.py` using the sibling visualization project's Python environment, Blender, and FFmpeg; the archived animation and domain settings in `../Codegen_Blender_Visualization_artifacts/` are required. The script reads these original videos directly, rather than the published wrist-view videos, so rebuilds do not composite the inset twice. The wrist views use the calibrated D405 camera, original geometry animation, and matching per-frame randomization settings, with the same reduced render samples as the local preview. `--skip-render` recomposes the videos from cached wrist frames after layout changes. `--page-only` refreshes `preview-domain-randomization.html#domain-randomization` after website edits without rendering again. The preview page and `output/previews/` media remain excluded from the GitHub Pages deployment bundle; the published copies under `assets/videos/pipeline/domain-randomization/` are included.
 
-Sim-to-Real Results appears under Technical Details → Data Efficiency and Robustness, before Robotwin Benchmark. It displays the previous main-results figure from `media/figures/main-results.png`, scaled to the available width with its original aspect ratio. Both the figure and the visible “View PDF” link open the original full-resolution `media/figures/main-results.pdf` in a new tab.
+Sim-to-Real Results appears under Technical Details → Data Efficiency and Robustness, before RoboTwin2.0 Benchmark. It displays the previous main-results figure from `media/figures/main-results.png`, scaled to the available width with its original aspect ratio. Both the figure and the visible “View PDF” link open the original full-resolution `media/figures/main-results.pdf` in a new tab.
 
-Robotwin Benchmark is a sibling subsection of Data Efficiency and Robustness under Technical Details, with matching heading typography, spacing, and navigation level. It begins with a brief comparison of UniKey and dense sampling on 10 RoboTwin 2.0 tasks. It uses the shared paragraph typography. The ten RoboTwin task buttons form a grid: five columns on wide screens, three in intermediate layouts, and two at 580 pixels or less. Clicking a task immediately shows its matching keypoint video and success-rate curve in the same location. The selected button is highlighted. Repeated task headings, standalone success-rate summaries, the comparison table, and carousel controls are removed.
+RoboTwin2.0 Benchmark is a sibling subsection of Data Efficiency and Robustness under Technical Details, with matching heading typography, spacing, and navigation level. It begins with a brief comparison of UniKey and dense sampling on 10 RoboTwin 2.0 tasks. It uses the shared paragraph typography. The ten RoboTwin task buttons form a grid: five columns on wide screens, three in intermediate layouts, and two at 580 pixels or less. Clicking a task immediately shows its matching keypoint video and success-rate curve in the same location. The selected button is highlighted. Repeated task headings, standalone success-rate summaries, the comparison table, and carousel controls are removed.
 
 Only the selected task panel is visible with JavaScript enabled. Switching tasks pauses the previous clip and resets the newly selected clip. Clicking the current task preserves playback. Arrow Left/Right and Home/End navigate tasks when the task picker or visualization region is focused; video progress sliders retain their own keyboard behavior. Task URL fragments support direct links and browser history. Videos pause when they leave view or the page is hidden. Without JavaScript, all video-and-curve panels remain available vertically.
 
@@ -126,7 +128,7 @@ All ten RoboTwin videos use Blender Cycles and retain their original 1440 × 108
 - `scripts/update_robotwin.py`: regenerates the curves using task-button labels; it does not recreate a table or result summaries.
 - `scripts/update_robotwin_media.py`: recreates keypoint annotations from clean rendered videos and recorded pixel coordinates, omitting stage captions, then refreshes posters, media checksums, and URL cache versions.
 - `assets/videos/realworld/`: the four supplied real-world rollouts, with playback controls and `preload="none"`, shown in two columns on desktop and one on mobile.
-- `UniKey.pdf`: the updated manuscript supplied as `CodeGen_ICRA-2.pdf`, linked from the Paper button and included in the GitHub Pages bundle.
+- `UniKey.pdf`: the current manuscript in the repository, linked from the Paper button and included in the GitHub Pages bundle.
 
 The current real-world source clips are `/home/yuan/Desktop/{hang_mug,arrange_table,flip_then_arrange_shoe,pack_battery}_w_text.mp4`, including their supplied text overlays. Their web copies are 1920 × 1080 H.264 at 30 fps with original AAC audio, approximately one minute long. They preserve all source frames and timing without trimming, padding, or a final-frame hold. The videos appear under Sim-to-Real → Real-World Execution. The text retains the reported 100% success rate for 30 minutes without real-world demonstrations or policy finetuning.
 

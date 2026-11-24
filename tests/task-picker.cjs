@@ -9,12 +9,12 @@ const source = fs.readFileSync(root + '/assets/site.js', 'utf8');
 const pipelineSource = fs.readFileSync(root + '/assets/pipeline.js', 'utf8');
 const autoplaySource = fs.readFileSync(root + '/assets/video-autoplay.js', 'utf8');
 const pipelineTasks = ['hang-mug', 'arrange-table', 'flip-and-arrange-shoe', 'pack-battery'];
-const readingOrder = ['Introducing UniKey', 'Expert Data Generation', 'Automated Detection and Correction of Failure', 'Sim-to-Real', 'Technical Details'];
+const readingOrder = ['Introducing UniKey', 'Expert Data Generation', 'Automated Detection and Correction of Failure', 'Sim-to-Real', 'Technical Details', 'Questions about UniKey'];
 const navigation = html.match(/<nav class="section-nav"[\s\S]*?<\/nav>/)[0];
-assert.deepStrictEqual(Array.from(navigation.matchAll(/<a href="#[^"]+" data-level="1"[^>]*>([\s\S]*?)<\/a>/g), match => match[1].replace(/<[^>]+>/g, '')), readingOrder);
+assert.deepStrictEqual(Array.from(navigation.matchAll(/<a href="#[^"]+" data-level="1"[^>]*>([\s\S]*?)<\/a>/g), match => match[1].replace(/<[^>]+>/g, '')), [...readingOrder.slice(0, -1), 'Q&amp;A']);
 assert.deepStrictEqual(Array.from(html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g), match => match[1].replace(/<[^>]+>/g, '')), readingOrder);
 assert.deepStrictEqual(Array.from(html.matchAll(/<div class="technical-subsection"[^>]*>\s*<h3[^>]*>([^<]+)<\/h3>/g), match => match[1]),
-  ['Policy Failure Detection and Correction', 'Data Efficiency and Robustness', 'Robotwin Benchmark']);
+  ['Policy Failure Detection and Correction', 'Data Efficiency and Robustness', 'RoboTwin2.0 Benchmark']);
 for (const match of navigation.matchAll(/href="#([^"]+)"/g)) {
   assert(html.includes('id="' + match[1] + '"'), 'section navigation must resolve to an existing section');
 }

@@ -9,8 +9,7 @@
     <meta property="og:description" content="Automatic corrective data generation for robust imitation learning, from simulation to the real world." />
     <meta property="og:type" content="website" />
     <title>UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning</title>
-    <link rel="preload" href="./assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./assets/site.css?v=1004072087c8" />
+    <link rel="stylesheet" href="./assets/site.css?v=9a70ed7e4155" />
     <script defer src="./assets/site.js?v=96c7bf23cf19"></script>
     <script defer src="./assets/video-controls.js?v=656ea36a298a"></script>
     <script defer src="./assets/video-autoplay.js?v=1937b2f18bd2"></script>
@@ -36,7 +35,8 @@
             <a href="#technical-details" data-level="1">Technical Details</a>
             <a href="#failure-detection-correction-title" data-level="2">Policy Failure Detection and Correction</a>
             <a href="#data-efficiency-title" data-level="2">Data Efficiency and Robustness</a>
-            <a href="#robotwin" data-level="2">Robotwin Benchmark</a>
+            <a href="#robotwin" data-level="2">RoboTwin2.0 Benchmark</a>
+            <a href="#questions" data-level="1">Q&amp;A</a>
           </nav>
           </aside>
           <article class="article-shell">
@@ -45,21 +45,29 @@
             <span class="title-mainline"><span class="title-brand">UniKey:</span> Keypoints as a Unified Interface</span>
             <span class="title-tagline">for Scalable Data Generation and Policy Learning</span>
           </h1>
+          <div class="author-institutions">
+          <div class="author-details">
           <p class="authors">
-            <span>Yuan Fang<sup>1</sup></span>,
-            <span>Yixuan Wang<sup>1</sup></span>,
-            <span>Peng-Hao Hsu<sup>1</sup></span>,
-            <span>Richard Cheng<sup>2</sup></span>,<br />
-            <span>Changxi Zheng<sup>1</sup></span>,
-            <span>Katherine Liu<sup>2</sup></span>, and
-            <span>Yunzhu Li<sup>1</sup></span>
+            <span><a href="https://yfang.info/" target="_blank" rel="noopener">Yuan Fang</a><sup>1</sup></span>,
+            <span><a href="https://www.yixuanwang.me/" target="_blank" rel="noopener">Yixuan Wang</a><sup>1</sup></span>,
+            <span><a href="https://penghaohsu.github.io/" target="_blank" rel="noopener">Peng-Hao Hsu</a><sup>1</sup></span>,
+            <span><a href="https://www.linkedin.com/in/richard-cheng-83838088" target="_blank" rel="noopener">Richard Cheng</a><sup>2</sup></span>,
+            <span><a href="https://www.cs.columbia.edu/~cxz/" target="_blank" rel="noopener">Changxi Zheng</a><sup>1</sup></span>,
+            <span><a href="https://www.thekatherineliu.com/" target="_blank" rel="noopener">Katherine Liu</a><sup>2</sup></span>, and
+            <span><a href="https://yunzhuli.github.io/" target="_blank" rel="noopener">Yunzhu Li</a><sup>1</sup></span>
           </p>
           <p class="affiliations">
-            <sup>1</sup> Columbia University<br />
-            <sup>2</sup> Toyota Research Institute
+            <span><sup>1</sup> Columbia University</span>
+            <span><sup>2</sup> Toyota Research Institute</span>
           </p>
+          </div>
+          <div class="institution-logos" aria-hidden="true">
+            <img class="columbia-logo" src="./assets/logos/columbia-reference.png" alt="" />
+            <img class="tri-logo" src="./assets/logos/tri-reference.png" alt="" />
+          </div>
+          </div>
           <div class="hero-actions">
-            <a class="button primary" href="./UniKey.pdf" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg> Paper</a>
+            <a class="button primary" href="./UniKey.pdf?v=1514deaaa240" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg> Paper</a>
             <a class="button" href="https://anonymous.4open.science/r/UniKey-E549/README.md" target="_blank" rel="noopener" aria-label="UniKey anonymous code repository" title="UniKey anonymous code repository">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                 <path d="M8 6 2 12 8 18M16 6l6 6-6 6M14 4l-4 16" />
@@ -80,7 +88,7 @@
           <div class="section-head">
             <h2 id="introduction-title">Introducing <span class="brand-name">UniKey</span></h2>
           </div>
-          <p class="pipeline-copy">Imitation learning policies can fail when small execution errors move the robot into states its demonstrations do not cover. Improving robustness often requires people to identify these failures and collect corrective demonstrations, a process that is costly to repeat across tasks.</p>
+          <p class="pipeline-copy">Imitation learning policies easily fail when small execution errors move the robot into states its demonstrations do not cover. Improving robustness often requires people to identify these failures and collect corrective demonstrations, a process that is costly to repeat across tasks.</p>
           <p class="pipeline-copy">We introduce <strong class="brand-name">UniKey</strong>, a framework that uses keypoints as a unified interface for scalable data generation and policy learning. The same keypoint programs generate expert demonstrations, monitor policy execution, and plan corrections from policy failure states.</p>
           <p class="pipeline-copy capability-lead"><span class="brand-name">UniKey</span> brings these capabilities together:</p>
           <ul class="capability-list">
@@ -96,7 +104,7 @@
           <span id="pipeline" class="anchor-target" aria-hidden="true"></span>
           <h2 id="data-generation-title">Expert Data Generation</h2>
         </div>
-        <p class="pipeline-copy"><span class="brand-name">UniKey</span> uses vision-language model (VLM) agents to read the task description and robot and object geometry, then design keypoints and keypoint trajectories. By executing the resulting keypoint programs across different object initializations, <span class="brand-name">UniKey</span> generates expert demonstrations at scale.</p>
+        <p class="pipeline-copy"><span class="brand-name">UniKey</span> uses vision-language model (VLM) agents to read the task description and robot and object geometry, then design keypoints and keypoint trajectories. By executing the resulting keypoint programs across different object initializations, <span class="brand-name">UniKey</span> <strong class="emphasis-black">generates expert demonstrations at scale</strong>.</p>
           <div class="task-picker pipeline-picker" role="group" aria-label="Choose an agentic keypoint program task" hidden>
             <button type="button" data-pipeline-task="hang-mug" aria-pressed="true" aria-controls="pipeline-hang-mug" class="active">Hang Mug</button>
             <button type="button" data-pipeline-task="arrange-table" aria-pressed="false" aria-controls="pipeline-arrange-table">Arrange Table</button>
@@ -137,7 +145,7 @@
         <div class="section-head">
           <h2 id="corrective-data-generation-title">Automated Detection and Correction of Failure</h2>
         </div>
-        <p class="pipeline-copy">Imitation learning still suffers from compounding errors during execution. To improve policy robustness, <span class="brand-name">UniKey</span> uses the same keypoint program to monitor policy execution and automatically generate corrective demonstrations from detected failure states.</p>
+        <p class="pipeline-copy">Imitation learning still suffers from compounding errors during execution. To improve policy robustness, <span class="brand-name">UniKey</span> uses the same keypoint program to monitor policy execution and <strong class="emphasis-black">automatically generate corrective demonstrations</strong> from detected failure states.</p>
           <div class="task-picker detection-picker" role="group" aria-label="Choose a task for automated detection and correction of failure" hidden>
             <button type="button" data-detection-task="hang-mug" aria-pressed="true" aria-controls="detection-hang-mug" class="active">Hang Mug</button>
             <button type="button" data-detection-task="arrange-table" aria-pressed="false" aria-controls="detection-arrange-table">Arrange Table</button>
@@ -646,7 +654,7 @@
         <p class="pipeline-copy"><span class="brand-name">UniKey</span> trains policies entirely in simulation and transfers them directly to the real robot. After iterative corrective data generation, the policy is finetuned on a domain-randomized dataset to prepare it for real-world deployment.</p>
         <div class="domain-randomization-block" id="domain-randomization" aria-labelledby="domain-randomization-title">
           <h3 id="domain-randomization-title">Domain Randomization</h3>
-          <p class="pipeline-copy"><span class="brand-name">UniKey</span> applies domain randomization of lighting, object textures, background, and cameras to the collected dataset and finetunes the policy on the augmented dataset. The finetuned policy is then deployed in the real world <strong>zero-shot</strong>.</p>
+          <p class="pipeline-copy"><span class="brand-name">UniKey</span> applies domain randomization of lighting, object textures, background, and cameras to the collected dataset and finetunes the policy on the augmented dataset. The finetuned policy is then <strong class="emphasis-black">deployed in the real world zero-shot</strong>.</p>
           <div class="task-picker domain-randomization-picker" role="group" aria-label="Choose a domain randomization task" hidden>
             <button type="button" data-domain-randomization-task="hang-mug" aria-pressed="true" aria-controls="domain-randomization-hang-mug" class="active">Hang Mug</button>
             <button type="button" data-domain-randomization-task="arrange-table" aria-pressed="false" aria-controls="domain-randomization-arrange-table">Arrange Table</button>
@@ -685,7 +693,7 @@
           <div class="subsection-head">
             <h3 id="evaluation-title">Real-World Execution</h3>
           </div>
-          <p class="pipeline-copy">Our sim-to-real policy achieves a <strong>100% success rate for 30 minutes</strong> on the following tasks, without real-world demonstrations or real-world policy finetuning. We overlay the real-world and simulated initial scenes, as shown on the MacBook screen, to ensure that both rollouts start from the same scene configuration.</p>
+          <p class="pipeline-copy">Our sim-to-real policy achieves a <strong>100% success rate for 30 minutes</strong> on the following tasks, <strong class="emphasis-black">without real-world demonstrations or real-world policy finetuning</strong>. We overlay the real-world and simulated initial scenes, as shown on the MacBook screen, to ensure that both rollouts start from the same scene configuration.</p>
           <div class="realworld-rollouts">
             <article aria-labelledby="hang-mug-title">
               <h4 id="hang-mug-title">Hang Mug</h4>
@@ -756,7 +764,7 @@
           </div>
         </div>
         <div class="technical-subsection" id="robotwin" aria-labelledby="robotwin-title">
-          <h3 id="robotwin-title">Robotwin Benchmark</h3>
+          <h3 id="robotwin-title">RoboTwin2.0 Benchmark</h3>
           <p class="pipeline-copy">We also evaluate <span class="brand-name">UniKey</span> against dense sampling on 10 RoboTwin 2.0 tasks. <span class="brand-name">UniKey</span> outperforms dense sampling across all 10 tasks.</p>
           <div class="task-picker" role="group" aria-label="Choose a RoboTwin task" hidden>
             <button type="button" data-task="adjust-bottle" aria-pressed="false" aria-controls="adjust-bottle">Adjust Bottle</button>
@@ -903,6 +911,42 @@
               </div>
             </article>
           </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="questions" aria-labelledby="questions-title">
+        <div class="section-head">
+          <h2 id="questions-title">Questions about <span class="brand-name">UniKey</span></h2>
+        </div>
+        <div class="qa-list">
+          <details>
+            <summary>What are keypoints? Does the policy use them?</summary>
+            <p>Keypoints are 3D points in simulation, such as a point on the robot’s end effector, the top of a mug handle, or the tip of a rack branch. We use keypoints to generate demonstrations, detect failures, and plan corrections. The policy takes RGB images as input and does not require keypoints.</p>
+          </details>
+          <details>
+            <summary>Who designs the keypoints and keypoint programs?</summary>
+            <p>GPT-6-Astra selects the keypoints and writes the programs in simulation. A human expert chooses physical parameters such as mass, friction, and penetration depth to match real-world behavior.</p>
+          </details>
+          <details>
+            <summary>Why do we need corrective data rather than pure dense sampling data? Is it basically DAgger?</summary>
+            <p>Small policy errors can compound. Corrective demonstrations teach recovery from states that dense sampling rarely covers. Yes, this is automated DAgger.</p>
+          </details>
+          <details>
+            <summary>How do we detect failure?</summary>
+            <p>We use the keypoint program to identify failed episodes. Within each failed episode, we compare the policy’s end-effector trajectory with the planner’s to locate the divergence frame.</p>
+          </details>
+          <details>
+            <summary>How do we generate a correction?</summary>
+            <p>We reset the simulator to the divergence frame and use the planner to complete the task.</p>
+          </details>
+          <details>
+            <summary>How do we transfer the policy to the real robot?</summary>
+            <p>We fine-tune the policy on simulated RGB data with randomized lighting, backgrounds, and object colors.</p>
+          </details>
+          <details>
+            <summary>What are the limitations of the framework?</summary>
+            <p>Sim-to-real performance depends on simulator accuracy, which in turn depends on the physical parameters chosen by a human expert and the physical model’s capabilities.</p>
+          </details>
         </div>
       </section>
           </article>
