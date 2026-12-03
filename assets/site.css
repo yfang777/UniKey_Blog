@@ -87,6 +87,7 @@ h1 > span { display: block; }
 .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 .hero-keypoint-video { width: 100%; margin: 34px auto 0; }
 .hero-keypoint-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
+.elapsed-rollout-link { display: inline-block; margin-top: 8px; font-size: 14px; text-decoration: underline; text-underline-offset: .16em; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 7px 14px; border: 1px solid #0c0c0c38; border-radius: 8px; font-size: 16px; line-height: 1.4; background: transparent; transition: border-color .16s, background .16s; }
 .button svg { width: 16px; height: 16px; }
 .button:hover { border-color: #0c0c0c99; background: #0c0c0c05; }
