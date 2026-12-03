@@ -20,7 +20,7 @@ Repository: [yfang777/UniKey_Blog](https://github.com/yfang777/UniKey_Blog).
 
 The GitHub Pages deployment target is [https://yfang777.github.io/UniKey_Blog/](https://yfang777.github.io/UniKey_Blog/).
 
-The Paper button opens [UniKey.pdf](https://yfang777.github.io/UniKey_Blog/UniKey.pdf), the current manuscript in the repository.
+The Paper button serves the supplied ICRA manuscript at its existing address, [UniKey.pdf](https://yfang777.github.io/UniKey_Blog/UniKey.pdf). The Code button opens the [UniKey GitHub repository](https://github.com/yfang777/UniKey).
 
 The composed introduction video is included at [output/social/unikey-introduction.mp4](https://yfang777.github.io/UniKey_Blog/output/social/unikey-introduction.mp4). Follow deployment progress in [GitHub Actions](https://github.com/yfang777/UniKey_Blog/actions/workflows/deploy-pages.yml).
 
